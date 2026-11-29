@@ -1,29 +1,29 @@
 brand,channel,status,reason,orders,value
-Wonder Bookstore,Shopee,CANCELED,Unpaid Order,637,157758800
-Wonder Bookstore,Shopee,CANCELED,"Modify existing order (colour, size, address, voucher, etc.)",255,66908400
-Wonder Bookstore,Shopee,CANCELED,Seller did not Ship,246,51262800
-Wonder Bookstore,Shopee,CANCELED,Others / change of mind,139,38941800
+Wonder Bookstore,Shopee,CANCELED,Unpaid Order,637,157794400
+Wonder Bookstore,Shopee,CANCELED,Seller did not Ship,274,56954800
+Wonder Bookstore,Shopee,CANCELED,"Modify existing order (colour, size, address, voucher, etc.)",256,67880200
+Wonder Bookstore,Shopee,CANCELED,Others / change of mind,137,38335200
 Wonder Bookstore,Shopee,CANCELED,Need to Modify Order,136,40237600
-Wonder Bookstore,Shopee,RETURNED,false,126,43435800
+Wonder Bookstore,Shopee,RETURNED,false,127,44960200
 Sinar Starbooks,Shopee,CANCELED,Unpaid Order,98,43330000
-Wonder Bookstore,Shopee,CANCELED,Need to change delivery address,81,23209200
+Wonder Bookstore,Shopee,CANCELED,Need to change delivery address,80,23088400
+Wonder Bookstore,Shopee,CANCELED,Need to Change Delivery Address,72,20776000
 Sinar Starbooks,Shopee,CANCELED,"Modify existing order (colour, size, address, voucher, etc.)",70,51007000
-Wonder Bookstore,Shopee,CANCELED,Need to Change Delivery Address,69,19899800
 Wonder Bookstore,Shopee,CANCELED,Others,64,17298400
-Wonder Bookstore,Tokopedia,CANCELED,Tidak perlu lagi,57,14550998
+Wonder Bookstore,Tokopedia,CANCELED,Tidak perlu lagi,56,14279198
+Wonder Bookstore,Shopee,CANCELED,Don't Want to Buy Anymore,49,13439400
 Wonder Bookstore,Shopee,CANCELED,Need to input / Change Voucher Code,47,15184400
-Wonder Bookstore,Shopee,CANCELED,Don't Want to Buy Anymore,47,13260800
 Sinar Starbooks,Shopee,CANCELED,Others / change of mind,46,19200000
-Wonder Bookstore,Tokopedia,CANCELED,Tidak disebut,38,9824000
+Wonder Bookstore,Tokopedia,CANCELED,Tidak disebut,39,9985800
 Sinar Starbooks,Shopee,CANCELED,Others,35,20708000
 Wonder Bookstore,Tokopedia,CANCELED,Pesanan dibatalkan karena pembeli terlambat membayar,30,7783800
+Wonder Bookstore,Shopee,CANCELED,Found Cheaper Elsewhere,27,8017600
 Sinar Starbooks,Shopee,CANCELED,Need to Modify Order,27,12002000
-Wonder Bookstore,Shopee,CANCELED,Found Cheaper Elsewhere,26,7320000
-Wonder Bookstore,Tokopedia,CANCELED,Otomatis dibatalkan karena melewati batas waktu pick up,24,5686800
+Wonder Bookstore,Tokopedia,CANCELED,Otomatis dibatalkan karena melewati batas waktu pick up,23,5521000
 Sinar Starbooks,Shopee,CANCELED,Seller did not Ship,21,14398000
 Sinar Starbooks,Shopee,CANCELED,Need to input / Change Voucher Code,20,9861000
+Sinar Starbooks,Shopee,RETURNED,false,19,22874000
 Sinar Starbooks,Shopee,CANCELED,Don't Want to Buy Anymore,18,10063000
-Sinar Starbooks,Shopee,RETURNED,false,18,21569000
 Sinar Starbooks,Tokopedia,CANCELED,Tidak perlu lagi,17,5458000
 Sinar Starbooks,Blibli,CANCELED,Tidak disebut,17,6516900
 Wonder Bookstore,Tokopedia,CANCELED,Ada harga yang lebih baik,16,4811600
@@ -33,9 +33,9 @@ Wonder Bookstore,Shopee,CANCELED,Other,15,5558600
 Sinar Starbooks,Blibli,CANCELED,Pembayaran Tidak Dilakukan,14,0
 Sinar Starbooks,Shopee,CANCELED,Other,14,7137000
 Sinar Starbooks,Shopee,CANCELED,Need to change delivery address,14,6964000
+Wonder Bookstore,Shopee,CANCELED,Payment Procedure too Troublesome,13,3325000
 Wonder Bookstore,Tokopedia,CANCELED,Biaya pengiriman mahal,12,3533798
 Wonder Bookstore,Shopee,CANCELED,Out of Stock,12,2883800
-Wonder Bookstore,Shopee,CANCELED,Payment Procedure too Troublesome,11,2395600
 Sinar Starbooks,Shopee,CANCELED,Need to Change Delivery Address,11,4433000
 Wonder Bookstore,TikTok Shop,CANCELED,No longer needed,8,2114400
 Wonder Bookstore,Tokopedia,CANCELED,Pesanan dibuat secara tidak sengaja,6,1508800
@@ -47,7 +47,6 @@ Wonder Bookstore,TikTok Shop,CANCELED,Need to change payment method,6,1439600
 Wonder Bookstore,Shopee,CANCELED,Seller is not responsive to my inquiries,6,919800
 Wonder Bookstore,Tokopedia,RETURNED,Produk tidak sesuai dengan deskripsi,5,994200
 Wonder Bookstore,TikTok Shop,CANCELED,Pesanan dibatalkan karena pembeli terlambat membayar,5,1255000
-Wonder Bookstore,Tokopedia,RETURNED,Produk atau aksesori tidak lengkap,4,2091400
 Kikkerland,Tokopedia,CANCELED,Pesanan dibatalkan karena pembeli terlambat membayar,4,627200
 Kikkerland,Tokopedia,CANCELED,Tidak disebut,4,809200
 Sinar Starbooks,Lazada,CANCELED,Mengubah pesanan (menambah/mengurangi produk),4,979730
@@ -58,10 +57,10 @@ Kikkerland,TikTok Shop,CANCELED,Tidak perlu lagi,4,1446200
 Kikkerland,TikTok Shop,CANCELED,Customer overdue to pay,3,290400
 Sinar Starbooks,TikTok Shop,RETURNED,Pengiriman paket gagal,3,710000
 Sinar Starbooks,Lazada,CANCELED,Pemesanan ganda,3,648810
+Wonder Bookstore,Tokopedia,RETURNED,Produk atau aksesori tidak lengkap,3,1607600
 Kikkerland,Tokopedia,CANCELED,Otomatis dibatalkan karena melewati batas waktu pick up,3,859400
 Wonder Bookstore,TikTok Shop,CANCELED,Tidak perlu lagi,3,291400
 Sinar Starbooks,Tokopedia,CANCELED,Pesanan dibuat secara tidak sengaja,3,982000
-Wonder Bookstore,Tokopedia,RETURNED,Pengiriman paket gagal,2,353600
 Sinar Starbooks,Tokopedia,RETURNED,Pengiriman paket gagal,2,552000
 Sinar Starbooks,Tokopedia,RETURNED,Produk tidak sesuai dengan deskripsi,2,820000
 Sinar Starbooks,TikTok Shop,RETURNED,Produk yang dikirim salah,2,552000
@@ -76,8 +75,10 @@ Sinar Starbooks,Lazada,CANCELED,Memutuskan untuk beli produk lain,2,392920
 Sinar Starbooks,Tokopedia,CANCELED,Informasi pengiriman salah,2,436000
 Sinar Starbooks,Shopee,CANCELED,Seller is not responsive to my inquiries,2,479000
 Wonder Bookstore,In-store POS,COMPLETED,Stok Habis,2,183000
+Wonder Bookstore,Shopee,REQUEST_CANCEL,false,2,488600
 Wonder Bookstore,TikTok Shop,CANCELED,Seller not responsive to inquiries,1,161800
 Wonder Bookstore,TikTok Shop,RETURNED,Product is defective or doesn't work,1,216800
+Wonder Bookstore,Tokopedia,RETURNED,Pengiriman paket gagal,1,284800
 Sinar Starbooks,TikTok Shop,CANCELED,Butuh barang lebih cepat,1,296000
 Sinar Starbooks,Tokopedia,CANCELED,Biaya pengiriman mahal,1,368000
 Wonder Bookstore,TikTok Shop,CANCELED,Need to update order with a voucher,1,161800
