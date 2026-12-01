@@ -1,25 +1,25 @@
 brand,channel,status,reason,orders,value
-Wonder Bookstore,Shopee,CANCELED,Unpaid Order,647,159960400
-Wonder Bookstore,Shopee,CANCELED,Seller did not Ship,277,57957000
-Wonder Bookstore,Shopee,CANCELED,"Modify existing order (colour, size, address, voucher, etc.)",257,68055200
-Wonder Bookstore,Shopee,CANCELED,Need to Modify Order,138,40157600
-Wonder Bookstore,Shopee,CANCELED,Others / change of mind,138,38838000
-Wonder Bookstore,Shopee,RETURNED,false,128,45344000
+Wonder Bookstore,Shopee,CANCELED,Unpaid Order,653,162151600
+Wonder Bookstore,Shopee,CANCELED,Seller did not Ship,281,58555200
+Wonder Bookstore,Shopee,CANCELED,"Modify existing order (colour, size, address, voucher, etc.)",259,67671400
+Wonder Bookstore,Shopee,CANCELED,Others / change of mind,141,39377200
+Wonder Bookstore,Shopee,CANCELED,Need to Modify Order,140,40013200
+Wonder Bookstore,Shopee,RETURNED,false,132,46237800
 Sinar Starbooks,Shopee,CANCELED,Unpaid Order,98,43330000
-Wonder Bookstore,Shopee,CANCELED,Need to change delivery address,82,23280000
-Wonder Bookstore,Shopee,CANCELED,Need to Change Delivery Address,73,21213800
-Sinar Starbooks,Shopee,CANCELED,"Modify existing order (colour, size, address, voucher, etc.)",70,51007000
-Wonder Bookstore,Shopee,CANCELED,Others,70,18560400
-Wonder Bookstore,Tokopedia,CANCELED,Tidak perlu lagi,54,12671598
+Wonder Bookstore,Shopee,CANCELED,Need to change delivery address,85,23783600
+Wonder Bookstore,Shopee,CANCELED,Need to Change Delivery Address,73,21037600
+Wonder Bookstore,Shopee,CANCELED,Others,71,18804200
+Sinar Starbooks,Shopee,CANCELED,"Modify existing order (colour, size, address, voucher, etc.)",69,50799000
+Wonder Bookstore,Tokopedia,CANCELED,Tidak perlu lagi,56,13112198
 Wonder Bookstore,Shopee,CANCELED,Don't Want to Buy Anymore,50,13775200
-Wonder Bookstore,Shopee,CANCELED,Need to input / Change Voucher Code,47,15185400
-Sinar Starbooks,Shopee,CANCELED,Others / change of mind,46,19200000
-Wonder Bookstore,Tokopedia,CANCELED,Tidak disebut,38,9454000
+Wonder Bookstore,Shopee,CANCELED,Need to input / Change Voucher Code,48,15304200
+Sinar Starbooks,Shopee,CANCELED,Others / change of mind,47,20004000
+Wonder Bookstore,Tokopedia,CANCELED,Tidak disebut,40,9959200
 Sinar Starbooks,Shopee,CANCELED,Others,36,21804000
-Wonder Bookstore,Tokopedia,CANCELED,Pesanan dibatalkan karena pembeli terlambat membayar,30,7783800
 Wonder Bookstore,Shopee,CANCELED,Found Cheaper Elsewhere,29,8490200
+Wonder Bookstore,Tokopedia,CANCELED,Pesanan dibatalkan karena pembeli terlambat membayar,29,7704800
 Sinar Starbooks,Shopee,CANCELED,Need to Modify Order,27,12002000
-Wonder Bookstore,Tokopedia,CANCELED,Otomatis dibatalkan karena melewati batas waktu pick up,22,5425200
+Wonder Bookstore,Tokopedia,CANCELED,Otomatis dibatalkan karena melewati batas waktu pick up,21,5136400
 Sinar Starbooks,Shopee,CANCELED,Seller did not Ship,21,14398000
 Sinar Starbooks,Shopee,CANCELED,Need to input / Change Voucher Code,20,9861000
 Sinar Starbooks,Shopee,RETURNED,false,19,22874000
@@ -37,8 +37,8 @@ Wonder Bookstore,Shopee,CANCELED,Payment Procedure too Troublesome,13,3325000
 Wonder Bookstore,Shopee,CANCELED,Out of Stock,12,2883800
 Wonder Bookstore,Tokopedia,CANCELED,Biaya pengiriman mahal,11,3264998
 Sinar Starbooks,Shopee,CANCELED,Need to Change Delivery Address,11,4433000
-Wonder Bookstore,TikTok Shop,CANCELED,No longer needed,8,2114400
-Wonder Bookstore,Tokopedia,CANCELED,Pesanan dibuat secara tidak sengaja,7,1605600
+Wonder Bookstore,TikTok Shop,CANCELED,No longer needed,7,1949600
+Wonder Bookstore,Tokopedia,CANCELED,Pesanan dibuat secara tidak sengaja,6,1243800
 Kikkerland,Tokopedia,CANCELED,Tidak perlu lagi,6,1084800
 Kikkerland,TikTok Shop,RETURNED,Pengiriman paket gagal,6,2851800
 Wonder Bookstore,TikTok Shop,CANCELED,Customer overdue to pay,6,1930800
@@ -47,23 +47,24 @@ Wonder Bookstore,TikTok Shop,CANCELED,Need to change payment method,6,1439600
 Wonder Bookstore,Shopee,CANCELED,Seller is not responsive to my inquiries,6,919800
 Wonder Bookstore,Tokopedia,RETURNED,Produk tidak sesuai dengan deskripsi,5,994200
 Wonder Bookstore,TikTok Shop,CANCELED,Pesanan dibatalkan karena pembeli terlambat membayar,5,1255000
-Kikkerland,Tokopedia,CANCELED,Pesanan dibatalkan karena pembeli terlambat membayar,4,627200
 Kikkerland,Tokopedia,CANCELED,Tidak disebut,4,809200
 Sinar Starbooks,Lazada,CANCELED,Mengubah pesanan (menambah/mengurangi produk),4,979730
 Wonder Bookstore,In-store POS,CANCELED,Metode pembayaran tidak tersedia,4,607400
 Sinar Starbooks,Shopee,CANCELED,Payment Procedure too Troublesome,4,1342000
 Wonder Bookstore,TikTok Shop,RETURNED,Pengiriman paket gagal,4,1334200
 Kikkerland,TikTok Shop,CANCELED,Tidak perlu lagi,4,1446200
-Sinar Starbooks,TikTok Shop,RETURNED,Pengiriman paket gagal,3,710000
+Kikkerland,Tokopedia,CANCELED,Otomatis dibatalkan karena melewati batas waktu pick up,4,996200
+Kikkerland,Tokopedia,CANCELED,Pesanan dibatalkan karena pembeli terlambat membayar,3,465400
 Sinar Starbooks,Lazada,CANCELED,Pemesanan ganda,3,648810
 Wonder Bookstore,Tokopedia,RETURNED,Produk atau aksesori tidak lengkap,3,1607600
-Kikkerland,Tokopedia,CANCELED,Otomatis dibatalkan karena melewati batas waktu pick up,3,859400
 Wonder Bookstore,TikTok Shop,CANCELED,Tidak perlu lagi,3,291400
 Sinar Starbooks,Tokopedia,CANCELED,Pesanan dibuat secara tidak sengaja,3,982000
 Sinar Starbooks,Tokopedia,RETURNED,Produk tidak sesuai dengan deskripsi,2,820000
 Sinar Starbooks,TikTok Shop,RETURNED,Produk yang dikirim salah,2,552000
+Sinar Starbooks,TikTok Shop,RETURNED,Pengiriman paket gagal,2,518000
 Kikkerland,TikTok Shop,CANCELED,Customer overdue to pay,2,193600
 Sinar Starbooks,TikTok Shop,CANCELED,Ongkir mahal,2,668000
+Wonder Bookstore,TikTok Shop,CANCELED,Need to update order with a voucher,2,307600
 Sinar Starbooks,Lazada,CANCELED,"Melebihi batas waktu pembayaran
 ",2,428070
 Wonder Bookstore,TikTok Shop,CANCELED,Perlu mengubah metode pembayaran,2,576600
@@ -74,12 +75,10 @@ Sinar Starbooks,Lazada,CANCELED,Memutuskan untuk beli produk lain,2,392920
 Sinar Starbooks,Tokopedia,CANCELED,Informasi pengiriman salah,2,436000
 Sinar Starbooks,Shopee,CANCELED,Seller is not responsive to my inquiries,2,479000
 Wonder Bookstore,In-store POS,COMPLETED,Stok Habis,2,183000
-Wonder Bookstore,TikTok Shop,CANCELED,Seller not responsive to inquiries,1,161800
 Wonder Bookstore,TikTok Shop,RETURNED,Product is defective or doesn't work,1,216800
 Wonder Bookstore,Tokopedia,RETURNED,Pengiriman paket gagal,1,284800
 Sinar Starbooks,TikTok Shop,CANCELED,Butuh barang lebih cepat,1,296000
 Sinar Starbooks,Tokopedia,CANCELED,Biaya pengiriman mahal,1,368000
-Wonder Bookstore,TikTok Shop,CANCELED,Need to update order with a voucher,1,161800
 Wonder Bookstore,TikTok Shop,CANCELED,Need item sooner,1,161800
 Kikkerland,TikTok Shop,CANCELED,No longer needed,1,96800
 Kikkerland,TikTok Shop,CANCELED,Need to update order with a voucher,1,96800
@@ -106,5 +105,8 @@ Wonder Bookstore,Shopee,CANCELED,3PL pickup Fail,1,181800
 Wonder Bookstore,Tokopedia,RETURNED,Paket tidak diterima,1,409600
 Wonder Bookstore,Tokopedia,CANCELED,Stok habis,1,302800
 Wonder Bookstore,In-store POS,CANCELED,Salah pilih varian (Warna/Ukuran),1,131800
+Sinar Starbooks,Lazada,CANCELED,"Stok habis
+
+",1,213560
 Kikkerland,Tokopedia,CANCELED,Ada harga yang lebih baik,1,135800
 Wonder Bookstore,In-store POS,CANCELED,Barang rusak/cacat saat di-scan,1,151800
