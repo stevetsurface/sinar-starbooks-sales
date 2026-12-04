@@ -1,30 +1,30 @@
 brand,channel,status,reason,orders,value
-Wonder Bookstore,Shopee,CANCELED,Unpaid Order,667,165115800
+Wonder Bookstore,Shopee,CANCELED,Unpaid Order,680,176959200
 Wonder Bookstore,Shopee,CANCELED,Seller did not Ship,279,57308800
-Wonder Bookstore,Shopee,CANCELED,"Modify existing order (colour, size, address, voucher, etc.)",258,67072000
+Wonder Bookstore,Shopee,CANCELED,"Modify existing order (colour, size, address, voucher, etc.)",261,67892400
 Wonder Bookstore,Shopee,CANCELED,Need to Modify Order,144,40530600
-Wonder Bookstore,Shopee,CANCELED,Others / change of mind,138,38827000
-Wonder Bookstore,Shopee,RETURNED,false,138,48762800
-Sinar Starbooks,Shopee,CANCELED,Unpaid Order,95,41655000
+Wonder Bookstore,Shopee,RETURNED,false,141,49428000
+Wonder Bookstore,Shopee,CANCELED,Others / change of mind,139,39008800
+Sinar Starbooks,Shopee,CANCELED,Unpaid Order,96,42356000
 Wonder Bookstore,Shopee,CANCELED,Need to change delivery address,89,24713800
-Wonder Bookstore,Shopee,CANCELED,Need to Change Delivery Address,74,21212400
+Wonder Bookstore,Shopee,CANCELED,Need to Change Delivery Address,75,21439200
 Wonder Bookstore,Shopee,CANCELED,Others,72,18592400
 Sinar Starbooks,Shopee,CANCELED,"Modify existing order (colour, size, address, voucher, etc.)",69,50799000
-Wonder Bookstore,Tokopedia,CANCELED,Tidak perlu lagi,57,13296998
+Wonder Bookstore,Tokopedia,CANCELED,Tidak perlu lagi,58,13519798
+Sinar Starbooks,Shopee,CANCELED,Others / change of mind,49,20417000
 Wonder Bookstore,Shopee,CANCELED,Don't Want to Buy Anymore,49,13601400
-Sinar Starbooks,Shopee,CANCELED,Others / change of mind,48,20149000
 Wonder Bookstore,Shopee,CANCELED,Need to input / Change Voucher Code,48,15267400
 Wonder Bookstore,Tokopedia,CANCELED,Tidak disebut,40,9933600
 Sinar Starbooks,Shopee,CANCELED,Others,35,21383000
-Wonder Bookstore,Tokopedia,CANCELED,Pesanan dibatalkan karena pembeli terlambat membayar,31,8364400
+Wonder Bookstore,Tokopedia,CANCELED,Pesanan dibatalkan karena pembeli terlambat membayar,32,8586200
 Wonder Bookstore,Shopee,CANCELED,Found Cheaper Elsewhere,27,7949400
 Sinar Starbooks,Shopee,CANCELED,Need to Modify Order,26,11662000
-Wonder Bookstore,Shopee,CANCELED,Payment Procedure too Troublesome,24,5149600
+Wonder Bookstore,Shopee,CANCELED,Payment Procedure too Troublesome,25,5256400
 Sinar Starbooks,Shopee,CANCELED,Seller did not Ship,21,14398000
 Wonder Bookstore,Tokopedia,CANCELED,Otomatis dibatalkan karena melewati batas waktu pick up,20,4672800
 Sinar Starbooks,Shopee,RETURNED,false,20,23968000
+Sinar Starbooks,Shopee,CANCELED,Don't Want to Buy Anymore,19,10255000
 Sinar Starbooks,Shopee,CANCELED,Need to input / Change Voucher Code,19,9181000
-Sinar Starbooks,Shopee,CANCELED,Don't Want to Buy Anymore,18,10063000
 Sinar Starbooks,Blibli,CANCELED,Tidak disebut,17,6516900
 Wonder Bookstore,Tokopedia,CANCELED,Ada harga yang lebih baik,17,4255600
 Sinar Starbooks,Tokopedia,CANCELED,Tidak disebut,16,4480000
@@ -35,8 +35,8 @@ Wonder Bookstore,Shopee,CANCELED,Other,15,5558600
 Sinar Starbooks,Shopee,CANCELED,Need to change delivery address,14,6964000
 Sinar Starbooks,Blibli,CANCELED,Pembayaran Tidak Dilakukan,14,0
 Wonder Bookstore,Tokopedia,CANCELED,Biaya pengiriman mahal,12,3449798
+Sinar Starbooks,Shopee,CANCELED,Need to Change Delivery Address,12,6027000
 Wonder Bookstore,Shopee,CANCELED,Out of Stock,12,2883800
-Sinar Starbooks,Shopee,CANCELED,Need to Change Delivery Address,11,4433000
 Wonder Bookstore,TikTok Shop,CANCELED,No longer needed,8,2115400
 Wonder Bookstore,Shopee,CANCELED,Seller is not responsive to my inquiries,7,1004600
 Wonder Bookstore,Tokopedia,CANCELED,Pesanan dibuat secara tidak sengaja,6,1243800
@@ -106,4 +106,6 @@ Wonder Bookstore,Tokopedia,CANCELED,Stok habis,1,302800
 Wonder Bookstore,In-store POS,CANCELED,Salah pilih varian (Warna/Ukuran),1,131800
 Kikkerland,Tokopedia,CANCELED,Ada harga yang lebih baik,1,135800
 Wonder Bookstore,In-store POS,CANCELED,Barang rusak/cacat saat di-scan,1,151800
+Wonder Bookstore,TikTok Shop,RETURNED,Kemasan atau produk rusak,1,263800
+Wonder Bookstore,Shopee,REQUEST_CANCEL,false,1,65800
 Sinar Starbooks,TikTok Shop,CANCELED,Ada harga yang lebih terjangkau,1,185000
