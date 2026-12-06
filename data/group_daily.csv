@@ -1,45 +1,4 @@
 date,brand,channel,location,group,revenue
-2026-09-06,Sinar Starbooks,Blibli,ONLINE,Buku umum,559440
-2026-09-06,Sinar Starbooks,Shopee,ONLINE,Buku umum,3320000
-2026-09-06,Sinar Starbooks,Shopee,ONLINE,Komik & manga,6691000
-2026-09-06,Wonder Bookstore,In-store POS,ASHTA,Alat tulis & gift,6425700
-2026-09-06,Wonder Bookstore,In-store POS,ASHTA,Buku anak,2078060
-2026-09-06,Wonder Bookstore,In-store POS,ASHTA,Buku umum,11328200
-2026-09-06,Wonder Bookstore,In-store POS,ASHTA,Komik & manga,560600
-2026-09-06,Wonder Bookstore,In-store POS,BALI-BERAWA,Alat tulis & gift,1045380
-2026-09-06,Wonder Bookstore,In-store POS,BALI-BERAWA,Buku anak,181800
-2026-09-06,Wonder Bookstore,In-store POS,BALI-BERAWA,Buku umum,1865740
-2026-09-06,Wonder Bookstore,In-store POS,BALI-BERAWA,Kafe,425000
-2026-09-06,Wonder Bookstore,In-store POS,BALI-TSM,Alat tulis & gift,1257200
-2026-09-06,Wonder Bookstore,In-store POS,BALI-TSM,Buku anak,1015600
-2026-09-06,Wonder Bookstore,In-store POS,BALI-TSM,Buku umum,2583140
-2026-09-06,Wonder Bookstore,In-store POS,HUBLIFE,Alat tulis & gift,100000
-2026-09-06,Wonder Bookstore,In-store POS,HUBLIFE,Buku anak,212800
-2026-09-06,Wonder Bookstore,In-store POS,HUBLIFE,Buku umum,634440
-2026-09-06,Wonder Bookstore,In-store POS,JKT-TSM,Alat tulis & gift,1492200
-2026-09-06,Wonder Bookstore,In-store POS,JKT-TSM,Buku anak,355600
-2026-09-06,Wonder Bookstore,In-store POS,JKT-TSM,Buku umum,2697620
-2026-09-06,Wonder Bookstore,In-store POS,JKT-TSM,Komik & manga,338660
-2026-09-06,Wonder Bookstore,In-store POS,PIM,Alat tulis & gift,6930540
-2026-09-06,Wonder Bookstore,In-store POS,PIM,Buku anak,1877400
-2026-09-06,Wonder Bookstore,In-store POS,PIM,Buku umum,11964820
-2026-09-06,Wonder Bookstore,Shopee,ASHTA,Buku umum,2494400
-2026-09-06,Wonder Bookstore,Shopee,BALI-BERAWA,Buku anak,912000
-2026-09-06,Wonder Bookstore,Shopee,BALI-BERAWA,Buku umum,1859800
-2026-09-06,Wonder Bookstore,Shopee,BALI-TSM,Buku umum,1081000
-2026-09-06,Wonder Bookstore,Shopee,HUBLIFE,Buku umum,911800
-2026-09-06,Wonder Bookstore,Shopee,JKT-TSM,Buku umum,823000
-2026-09-06,Wonder Bookstore,Shopee,ONLINE,Buku umum,2443800
-2026-09-06,Wonder Bookstore,Shopee,PIM,Alat tulis & gift,438000
-2026-09-06,Wonder Bookstore,Shopee,PIM,Buku anak,302800
-2026-09-06,Wonder Bookstore,Shopee,PIM,Buku umum,3862800
-2026-09-06,Wonder Bookstore,TikTok Shop,BALI-BERAWA,Buku umum,485640
-2026-09-06,Wonder Bookstore,TikTok Shop,PIM,Buku umum,80560
-2026-09-06,Wonder Bookstore,Tokopedia,ASHTA,Alat tulis & gift,170050
-2026-09-06,Wonder Bookstore,Tokopedia,BALI-BERAWA,Buku anak,150860
-2026-09-06,Wonder Bookstore,Tokopedia,BALI-BERAWA,Buku umum,432820
-2026-09-06,Wonder Bookstore,Tokopedia,JKT-TSM,Buku umum,334210
-2026-09-06,Wonder Bookstore,Tokopedia,PIM,Buku umum,1698480
 2026-09-07,Kikkerland,Tokopedia,ONLINE,Buku umum,513320
 2026-09-07,Sinar Starbooks,Blibli,ONLINE,Buku umum,204120
 2026-09-07,Sinar Starbooks,Shopee,ONLINE,Buku umum,342000
@@ -3701,7 +3660,7 @@ date,brand,channel,location,group,revenue
 2026-11-20,Wonder Bookstore,In-store POS,PIM,Buku umum,4054720
 2026-11-20,Wonder Bookstore,Shopee,ASHTA,Alat tulis & gift,65000
 2026-11-20,Wonder Bookstore,Shopee,ASHTA,Buku anak,659000
-2026-11-20,Wonder Bookstore,Shopee,ASHTA,Buku umum,2678900
+2026-11-20,Wonder Bookstore,Shopee,ASHTA,Buku umum,2582100
 2026-11-20,Wonder Bookstore,Shopee,ASHTA,Komik & manga,593000
 2026-11-20,Wonder Bookstore,Shopee,BALI-BERAWA,Buku anak,2218000
 2026-11-20,Wonder Bookstore,Shopee,BALI-BERAWA,Buku umum,371800
@@ -4194,7 +4153,7 @@ date,brand,channel,location,group,revenue
 2026-11-29,Wonder Bookstore,Shopee,JKT-TSM,Buku umum,3087400
 2026-11-29,Wonder Bookstore,Shopee,ONLINE,Alat tulis & gift,65000
 2026-11-29,Wonder Bookstore,Shopee,ONLINE,Buku anak,945600
-2026-11-29,Wonder Bookstore,Shopee,ONLINE,Buku umum,7708600
+2026-11-29,Wonder Bookstore,Shopee,ONLINE,Buku umum,7871400
 2026-11-29,Wonder Bookstore,Shopee,ONLINE,Komik & manga,181800
 2026-11-29,Wonder Bookstore,Shopee,PIM,Alat tulis & gift,1359000
 2026-11-29,Wonder Bookstore,Shopee,PIM,Buku anak,698400
@@ -4298,7 +4257,7 @@ date,brand,channel,location,group,revenue
 2026-12-01,Wonder Bookstore,Shopee,JKT-TSM,Buku umum,1185000
 2026-12-01,Wonder Bookstore,Shopee,ONLINE,Alat tulis & gift,389000
 2026-12-01,Wonder Bookstore,Shopee,ONLINE,Buku anak,793000
-2026-12-01,Wonder Bookstore,Shopee,ONLINE,Buku umum,6198800
+2026-12-01,Wonder Bookstore,Shopee,ONLINE,Buku umum,6360600
 2026-12-01,Wonder Bookstore,Shopee,PIM,Alat tulis & gift,179000
 2026-12-01,Wonder Bookstore,Shopee,PIM,Buku anak,1205600
 2026-12-01,Wonder Bookstore,Shopee,PIM,Buku umum,5460000
@@ -4354,7 +4313,7 @@ date,brand,channel,location,group,revenue
 2026-12-02,Wonder Bookstore,Shopee,JKT-TSM,Alat tulis & gift,474000
 2026-12-02,Wonder Bookstore,Shopee,JKT-TSM,Buku umum,4249400
 2026-12-02,Wonder Bookstore,Shopee,ONLINE,Buku anak,273400
-2026-12-02,Wonder Bookstore,Shopee,ONLINE,Buku umum,9937800
+2026-12-02,Wonder Bookstore,Shopee,ONLINE,Buku umum,9776000
 2026-12-02,Wonder Bookstore,Shopee,PIM,Buku anak,1255000
 2026-12-02,Wonder Bookstore,Shopee,PIM,Buku umum,10011800
 2026-12-02,Wonder Bookstore,TikTok Shop,ONLINE,Buku umum,161800
@@ -4404,7 +4363,7 @@ date,brand,channel,location,group,revenue
 2026-12-03,Wonder Bookstore,Shopee,JKT-TSM,Buku anak,502200
 2026-12-03,Wonder Bookstore,Shopee,JKT-TSM,Buku umum,2053800
 2026-12-03,Wonder Bookstore,Shopee,ONLINE,Alat tulis & gift,259000
-2026-12-03,Wonder Bookstore,Shopee,ONLINE,Buku umum,6694200
+2026-12-03,Wonder Bookstore,Shopee,ONLINE,Buku umum,7665000
 2026-12-03,Wonder Bookstore,Shopee,ONLINE,Komik & manga,941400
 2026-12-03,Wonder Bookstore,Shopee,PIM,Alat tulis & gift,602600
 2026-12-03,Wonder Bookstore,Shopee,PIM,Buku anak,645000
@@ -4425,7 +4384,7 @@ date,brand,channel,location,group,revenue
 2026-12-04,Sinar Starbooks,Blibli,ONLINE,Buku umum,876600
 2026-12-04,Sinar Starbooks,Shopee,ONLINE,Buku anak,156000
 2026-12-04,Sinar Starbooks,Shopee,ONLINE,Buku umum,1351000
-2026-12-04,Sinar Starbooks,Shopee,ONLINE,Komik & manga,4026000
+2026-12-04,Sinar Starbooks,Shopee,ONLINE,Komik & manga,3808000
 2026-12-04,Wonder Bookstore,In-store POS,ASHTA,Alat tulis & gift,3417670
 2026-12-04,Wonder Bookstore,In-store POS,ASHTA,Buku anak,492600
 2026-12-04,Wonder Bookstore,In-store POS,ASHTA,Buku umum,5430780
@@ -4456,13 +4415,13 @@ date,brand,channel,location,group,revenue
 2026-12-04,Wonder Bookstore,Shopee,BALI-BERAWA,Buku umum,777200
 2026-12-04,Wonder Bookstore,Shopee,BALI-BERAWA,Komik & manga,242800
 2026-12-04,Wonder Bookstore,Shopee,BALI-TSM,Buku anak,495400
-2026-12-04,Wonder Bookstore,Shopee,BALI-TSM,Buku umum,852000
+2026-12-04,Wonder Bookstore,Shopee,BALI-TSM,Buku umum,653200
 2026-12-04,Wonder Bookstore,Shopee,HUBLIFE,Buku anak,287400
 2026-12-04,Wonder Bookstore,Shopee,HUBLIFE,Buku umum,803200
-2026-12-04,Wonder Bookstore,Shopee,JKT-TSM,Buku anak,1016800
-2026-12-04,Wonder Bookstore,Shopee,JKT-TSM,Buku umum,1279600
+2026-12-04,Wonder Bookstore,Shopee,JKT-TSM,Buku anak,1051800
+2026-12-04,Wonder Bookstore,Shopee,JKT-TSM,Buku umum,1458400
 2026-12-04,Wonder Bookstore,Shopee,ONLINE,Buku anak,223600
-2026-12-04,Wonder Bookstore,Shopee,ONLINE,Buku umum,5017200
+2026-12-04,Wonder Bookstore,Shopee,ONLINE,Buku umum,4503800
 2026-12-04,Wonder Bookstore,Shopee,PIM,Alat tulis & gift,1372800
 2026-12-04,Wonder Bookstore,Shopee,PIM,Buku anak,740000
 2026-12-04,Wonder Bookstore,Shopee,PIM,Buku umum,3105200
@@ -4477,25 +4436,72 @@ date,brand,channel,location,group,revenue
 2026-12-04,Wonder Bookstore,Tokopedia,ONLINE,Buku umum,1301200
 2026-12-04,Wonder Bookstore,Tokopedia,PIM,Alat tulis & gift,598400
 2026-12-04,Wonder Bookstore,Tokopedia,PIM,Buku umum,900000
-2026-12-05,Sinar Starbooks,Shopee,ONLINE,Komik & manga,592000
-2026-12-05,Wonder Bookstore,In-store POS,BALI-BERAWA,Alat tulis & gift,29800
-2026-12-05,Wonder Bookstore,In-store POS,BALI-BERAWA,Buku umum,827400
-2026-12-05,Wonder Bookstore,In-store POS,BALI-BERAWA,Kafe,66000
-2026-12-05,Wonder Bookstore,In-store POS,BALI-TSM,Buku anak,484020
-2026-12-05,Wonder Bookstore,In-store POS,BALI-TSM,Buku umum,131800
-2026-12-05,Wonder Bookstore,In-store POS,BALI-TSM,Komik & manga,253620
-2026-12-05,Wonder Bookstore,In-store POS,PAMERAN PIM,Alat tulis & gift,410000
-2026-12-05,Wonder Bookstore,In-store POS,PAMERAN PIM,Buku anak,347600
-2026-12-05,Wonder Bookstore,In-store POS,PAMERAN PIM,Buku umum,939200
-2026-12-05,Wonder Bookstore,Shopee,ASHTA,Buku umum,174800
-2026-12-05,Wonder Bookstore,Shopee,BALI-BERAWA,Buku umum,1137800
-2026-12-05,Wonder Bookstore,Shopee,HUBLIFE,Buku anak,83600
-2026-12-05,Wonder Bookstore,Shopee,HUBLIFE,Buku umum,696000
-2026-12-05,Wonder Bookstore,Shopee,JKT-TSM,Buku umum,178800
-2026-12-05,Wonder Bookstore,Shopee,ONLINE,Buku umum,1090800
-2026-12-05,Wonder Bookstore,Shopee,PIM,Buku anak,131600
-2026-12-05,Wonder Bookstore,Shopee,PIM,Buku umum,676400
+2026-12-05,Sinar Starbooks,Shopee,ONLINE,Buku umum,626000
+2026-12-05,Sinar Starbooks,Shopee,ONLINE,Komik & manga,36229000
+2026-12-05,Sinar Starbooks,Tokopedia,ONLINE,Komik & manga,11651800
+2026-12-05,Wonder Bookstore,In-store POS,ASHTA,Alat tulis & gift,5097410
+2026-12-05,Wonder Bookstore,In-store POS,ASHTA,Buku anak,3061540
+2026-12-05,Wonder Bookstore,In-store POS,ASHTA,Buku umum,9359860
+2026-12-05,Wonder Bookstore,In-store POS,BALI-BERAWA,Alat tulis & gift,1120600
+2026-12-05,Wonder Bookstore,In-store POS,BALI-BERAWA,Buku anak,131800
+2026-12-05,Wonder Bookstore,In-store POS,BALI-BERAWA,Buku umum,2669200
+2026-12-05,Wonder Bookstore,In-store POS,BALI-BERAWA,Kafe,423000
+2026-12-05,Wonder Bookstore,In-store POS,BALI-TSM,Alat tulis & gift,2415200
+2026-12-05,Wonder Bookstore,In-store POS,BALI-TSM,Buku anak,878940
+2026-12-05,Wonder Bookstore,In-store POS,BALI-TSM,Buku umum,2765380
+2026-12-05,Wonder Bookstore,In-store POS,BALI-TSM,Komik & manga,489220
+2026-12-05,Wonder Bookstore,In-store POS,HUBLIFE,Alat tulis & gift,94100
+2026-12-05,Wonder Bookstore,In-store POS,HUBLIFE,Buku anak,774640
+2026-12-05,Wonder Bookstore,In-store POS,HUBLIFE,Buku umum,76800
+2026-12-05,Wonder Bookstore,In-store POS,JKT-TSM,Alat tulis & gift,472110
+2026-12-05,Wonder Bookstore,In-store POS,JKT-TSM,Buku anak,1706600
+2026-12-05,Wonder Bookstore,In-store POS,JKT-TSM,Buku umum,2850200
+2026-12-05,Wonder Bookstore,In-store POS,PAMERAN PIM,Alat tulis & gift,3601000
+2026-12-05,Wonder Bookstore,In-store POS,PAMERAN PIM,Buku anak,2349800
+2026-12-05,Wonder Bookstore,In-store POS,PAMERAN PIM,Buku umum,1171800
+2026-12-05,Wonder Bookstore,In-store POS,PIM,Alat tulis & gift,3451400
+2026-12-05,Wonder Bookstore,In-store POS,PIM,Buku anak,1480840
+2026-12-05,Wonder Bookstore,In-store POS,PIM,Buku umum,5019840
+2026-12-05,Wonder Bookstore,Shopee,ASHTA,Alat tulis & gift,590000
+2026-12-05,Wonder Bookstore,Shopee,ASHTA,Buku anak,316600
+2026-12-05,Wonder Bookstore,Shopee,ASHTA,Buku umum,2261600
+2026-12-05,Wonder Bookstore,Shopee,BALI-BERAWA,Buku anak,181800
+2026-12-05,Wonder Bookstore,Shopee,BALI-BERAWA,Buku umum,2209800
+2026-12-05,Wonder Bookstore,Shopee,BALI-TSM,Buku anak,826000
+2026-12-05,Wonder Bookstore,Shopee,BALI-TSM,Buku umum,912600
+2026-12-05,Wonder Bookstore,Shopee,BALI-TSM,Komik & manga,181800
+2026-12-05,Wonder Bookstore,Shopee,HUBLIFE,Buku anak,560600
+2026-12-05,Wonder Bookstore,Shopee,HUBLIFE,Buku umum,1454200
+2026-12-05,Wonder Bookstore,Shopee,JKT-TSM,Buku anak,131800
+2026-12-05,Wonder Bookstore,Shopee,JKT-TSM,Buku umum,1776000
+2026-12-05,Wonder Bookstore,Shopee,ONLINE,Buku anak,181800
+2026-12-05,Wonder Bookstore,Shopee,ONLINE,Buku umum,6872400
+2026-12-05,Wonder Bookstore,Shopee,PIM,Alat tulis & gift,358000
+2026-12-05,Wonder Bookstore,Shopee,PIM,Buku anak,278400
+2026-12-05,Wonder Bookstore,Shopee,PIM,Buku umum,3984000
 2026-12-05,Wonder Bookstore,TikTok Shop,ONLINE,Buku umum,161800
-2026-12-05,Wonder Bookstore,Tokopedia,BALI-BERAWA,Buku anak,131800
+2026-12-05,Wonder Bookstore,Tokopedia,ASHTA,Buku anak,131800
+2026-12-05,Wonder Bookstore,Tokopedia,ASHTA,Buku umum,270600
+2026-12-05,Wonder Bookstore,Tokopedia,BALI-BERAWA,Buku anak,290600
+2026-12-05,Wonder Bookstore,Tokopedia,BALI-BERAWA,Komik & manga,181800
+2026-12-05,Wonder Bookstore,Tokopedia,BALI-TSM,Buku umum,524600
+2026-12-05,Wonder Bookstore,Tokopedia,JKT-TSM,Buku umum,165800
 2026-12-05,Wonder Bookstore,Tokopedia,PIM,Alat tulis & gift,295000
 2026-12-05,Wonder Bookstore,Tokopedia,PIM,Komik & manga,194800
+2026-12-06,Sinar Starbooks,Shopee,ONLINE,Komik & manga,601000
+2026-12-06,Sinar Starbooks,Tokopedia,ONLINE,Komik & manga,179000
+2026-12-06,Wonder Bookstore,In-store POS,BALI-BERAWA,Kafe,36000
+2026-12-06,Wonder Bookstore,Shopee,ASHTA,Buku umum,295600
+2026-12-06,Wonder Bookstore,Shopee,HUBLIFE,Buku anak,424600
+2026-12-06,Wonder Bookstore,Shopee,HUBLIFE,Buku umum,406000
+2026-12-06,Wonder Bookstore,Shopee,JKT-TSM,Buku anak,65800
+2026-12-06,Wonder Bookstore,Shopee,JKT-TSM,Buku umum,275800
+2026-12-06,Wonder Bookstore,Shopee,ONLINE,Buku umum,322400
+2026-12-06,Wonder Bookstore,Shopee,PIM,Buku anak,176800
+2026-12-06,Wonder Bookstore,Shopee,PIM,Buku umum,678600
+2026-12-06,Wonder Bookstore,TikTok Shop,HUBLIFE,Buku umum,178800
+2026-12-06,Wonder Bookstore,Tokopedia,BALI-BERAWA,Buku umum,2037800
+2026-12-06,Wonder Bookstore,Tokopedia,HUBLIFE,Buku anak,65800
+2026-12-06,Wonder Bookstore,Tokopedia,JKT-TSM,Buku anak,264800
+2026-12-06,Wonder Bookstore,Tokopedia,JKT-TSM,Buku umum,118800
+2026-12-06,Wonder Bookstore,Tokopedia,PIM,Buku umum,495800
