@@ -1,176 +1,4 @@
 brand,kind,location,dow,hour,orders,revenue
-Wonder Bookstore,online,PIM,4,0,13,4019425
-Wonder Bookstore,online,ONLINE,4,0,16,2682047
-Wonder Bookstore,online,ASHTA,4,0,19,5528918
-Sinar Starbooks,online,ONLINE,4,0,6,1397815
-Wonder Bookstore,online,BALI-BERAWA,4,0,7,2081252
-Wonder Bookstore,online,JKT-TSM,4,0,10,2220889
-Wonder Bookstore,online,PIM,4,1,7,1171991
-Wonder Bookstore,online,JKT-TSM,4,1,6,1038109
-Wonder Bookstore,online,BALI-TSM,4,1,2,369938
-Sinar Starbooks,online,ONLINE,4,1,2,1304820
-Wonder Bookstore,online,ONLINE,4,1,8,1398373
-Wonder Bookstore,online,PIM,4,2,4,1391690
-Wonder Bookstore,online,ASHTA,4,2,1,323616
-Wonder Bookstore,online,ONLINE,4,2,2,265750
-Wonder Bookstore,online,ASHTA,4,3,3,450478
-Sinar Starbooks,online,ONLINE,4,4,1,161360
-Wonder Bookstore,online,ONLINE,4,5,7,1372764
-Wonder Bookstore,online,PIM,4,5,6,1419920
-Wonder Bookstore,online,PIM,4,6,17,3979519
-Wonder Bookstore,online,BALI-BERAWA,4,6,4,514835
-Wonder Bookstore,online,ONLINE,4,6,11,2178958
-Wonder Bookstore,online,ASHTA,4,6,2,436925
-Sinar Starbooks,online,ONLINE,4,6,3,1052340
-Wonder Bookstore,online,PIM,4,7,9,2940077
-Wonder Bookstore,online,BALI-BERAWA,4,7,5,966458
-Wonder Bookstore,online,JKT-TSM,4,7,9,1913831
-Wonder Bookstore,store,JKT-TSM,4,7,1,92000
-Sinar Starbooks,online,ONLINE,4,7,4,1103045
-Wonder Bookstore,online,ASHTA,4,8,20,4017856
-Wonder Bookstore,online,BALI-BERAWA,4,8,9,1622059
-Wonder Bookstore,online,HUBLIFE,4,8,3,503649
-Wonder Bookstore,store,JKT-TSM,4,8,4,657600
-Wonder Bookstore,online,JKT-TSM,4,8,14,2067003
-Wonder Bookstore,online,PIM,4,8,30,8553205
-Wonder Bookstore,online,ONLINE,4,8,23,4548145
-Wonder Bookstore,online,PIM,4,9,29,7764489
-Wonder Bookstore,store,JKT-TSM,4,9,6,1108000
-Wonder Bookstore,online,BALI-TSM,4,9,5,599666
-Wonder Bookstore,online,JKT-TSM,4,9,8,1203120
-Wonder Bookstore,online,ONLINE,4,9,24,4313847
-Wonder Bookstore,online,BALI-BERAWA,4,9,10,2093273
-Wonder Bookstore,online,ASHTA,4,9,18,6236309
-Wonder Bookstore,store,BALI-BERAWA,4,9,16,1896800
-Wonder Bookstore,store,PAMERAN JKT-TSM,4,9,22,3655420
-Wonder Bookstore,online,PIM,4,10,37,10731529
-Wonder Bookstore,online,ONLINE,4,10,27,5138849
-Wonder Bookstore,store,PIM,4,10,22,7910990
-Wonder Bookstore,store,PAMERAN JKT-TSM,4,10,15,2883560
-Wonder Bookstore,online,HUBLIFE,4,10,7,822001
-Wonder Bookstore,online,ASHTA,4,10,19,4428240
-Wonder Bookstore,store,BALI-BERAWA,4,10,30,3096130
-Wonder Bookstore,online,JKT-TSM,4,10,14,2357123
-Wonder Bookstore,store,HUBLIFE,4,10,5,612410
-Wonder Bookstore,online,BALI-BERAWA,4,10,6,1156946
-Wonder Bookstore,store,ASHTA,4,10,16,3652920
-Sinar Starbooks,online,ONLINE,4,11,12,4334995
-Wonder Bookstore,store,ASHTA,4,11,46,10977160
-Wonder Bookstore,store,PAMERAN JKT-TSM,4,11,22,3166280
-Wonder Bookstore,online,PIM,4,11,19,4181165
-Wonder Bookstore,store,PIM,4,11,28,5912530
-Wonder Bookstore,online,ASHTA,4,11,16,2816167
-Wonder Bookstore,store,BALI-TSM,4,11,7,1079540
-Wonder Bookstore,online,JKT-TSM,4,11,12,1498716
-Wonder Bookstore,online,BALI-BERAWA,4,11,8,1602753
-Wonder Bookstore,store,BALI-BERAWA,4,11,30,8011290
-Wonder Bookstore,online,HUBLIFE,4,11,4,317744
-Wonder Bookstore,online,ONLINE,4,11,22,5045080
-Wonder Bookstore,online,ONLINE,4,12,24,4137175
-Wonder Bookstore,online,HUBLIFE,4,12,5,636855
-Wonder Bookstore,online,JKT-TSM,4,12,14,2741109
-Wonder Bookstore,online,BALI-TSM,4,12,7,1797695
-Wonder Bookstore,store,BALI-BERAWA,4,12,20,2653320
-Wonder Bookstore,online,BALI-BERAWA,4,12,10,2335775
-Wonder Bookstore,store,JKT-TSM,4,12,11,2438630
-Wonder Bookstore,online,PIM,4,12,16,5268683
-Wonder Bookstore,store,ASHTA,4,12,69,18377040
-Wonder Bookstore,online,ASHTA,4,12,17,2906972
-Wonder Bookstore,store,PAMERAN JKT-TSM,4,12,31,3599140
-Wonder Bookstore,store,HUBLIFE,4,12,3,725700
-Wonder Bookstore,store,PIM,4,12,42,11273050
-Wonder Bookstore,store,BALI-TSM,4,12,17,3963040
-Sinar Starbooks,online,ONLINE,4,12,12,2898101
-Wonder Bookstore,online,PIM,4,13,30,6946412
-Wonder Bookstore,store,JKT-TSM,4,13,7,1633580
-Sinar Starbooks,online,ONLINE,4,13,18,8862765
-Wonder Bookstore,online,ONLINE,4,13,21,3262372
-Wonder Bookstore,online,BALI-BERAWA,4,13,5,777431
-Wonder Bookstore,online,ASHTA,4,13,12,2406952
-Wonder Bookstore,online,JKT-TSM,4,13,12,1960629
-Wonder Bookstore,store,PIM,4,13,43,9180440
-Wonder Bookstore,store,ASHTA,4,13,59,12133330
-Wonder Bookstore,store,PAMERAN JKT-TSM,4,13,10,1815300
-Wonder Bookstore,online,ASHTA,4,14,19,3977941
-Sinar Starbooks,online,ONLINE,4,14,19,7248500
-Wonder Bookstore,online,PIM,4,14,30,6911359
-Wonder Bookstore,store,ASHTA,4,14,47,14595680
-Wonder Bookstore,store,HUBLIFE,4,14,4,1417720
-Wonder Bookstore,online,HUBLIFE,4,14,10,1620245
-Wonder Bookstore,online,BALI-TSM,4,14,5,1293810
-Wonder Bookstore,store,BALI-BERAWA,4,14,28,8956440
-Wonder Bookstore,store,JKT-TSM,4,14,14,2840140
-Wonder Bookstore,store,PIM,4,14,37,8321830
-Wonder Bookstore,store,BALI-TSM,4,14,7,965990
-Wonder Bookstore,online,PIM,4,15,24,4768755
-Wonder Bookstore,store,PIM,4,15,34,7386740
-Sinar Starbooks,online,ONLINE,4,15,7,2749870
-Wonder Bookstore,store,PAMERAN JKT-TSM,4,15,1,423600
-Wonder Bookstore,online,ONLINE,4,15,14,2174095
-Wonder Bookstore,online,JKT-TSM,4,15,7,1049759
-Wonder Bookstore,store,HUBLIFE,4,15,9,3149420
-Wonder Bookstore,online,BALI-BERAWA,4,15,5,2467419
-Wonder Bookstore,store,ASHTA,4,15,56,11732740
-Wonder Bookstore,store,BALI-BERAWA,4,15,18,2358100
-Wonder Bookstore,online,PIM,4,16,21,3645018
-Wonder Bookstore,online,BALI-TSM,4,16,4,1854308
-Wonder Bookstore,store,BALI-TSM,4,16,14,3158764
-Wonder Bookstore,online,ONLINE,4,16,10,1656222
-Wonder Bookstore,store,PIM,4,16,26,6303500
-Wonder Bookstore,store,ASHTA,4,16,41,12008830
-Sinar Starbooks,online,ONLINE,4,16,5,879736
-Wonder Bookstore,online,PIM,4,17,16,3643803
-Wonder Bookstore,online,ONLINE,4,17,11,1552636
-Wonder Bookstore,store,PIM,4,17,35,9580800
-Wonder Bookstore,store,HUBLIFE,4,17,5,2251120
-Wonder Bookstore,store,BALI-BERAWA,4,17,13,2152720
-Wonder Bookstore,online,ASHTA,4,17,15,3049336
-Wonder Bookstore,store,JKT-TSM,4,17,15,3248700
-Wonder Bookstore,store,ASHTA,4,17,46,10930440
-Wonder Bookstore,online,BALI-BERAWA,4,18,7,1546876
-Wonder Bookstore,online,PIM,4,18,13,2562697
-Wonder Bookstore,store,ASHTA,4,18,44,8880510
-Wonder Bookstore,online,ONLINE,4,18,6,1138258
-Sinar Starbooks,online,ONLINE,4,18,8,1837169
-Wonder Bookstore,store,PIM,4,18,35,11693710
-Wonder Bookstore,store,HUBLIFE,4,18,6,913210
-Wonder Bookstore,store,JKT-TSM,4,18,17,2956145
-Wonder Bookstore,store,BALI-TSM,4,18,10,3454040
-Wonder Bookstore,store,BALI-BERAWA,4,18,18,1698300
-Wonder Bookstore,online,JKT-TSM,4,18,6,1312143
-Wonder Bookstore,online,HUBLIFE,4,19,6,1085729
-Sinar Starbooks,online,ONLINE,4,19,8,2356690
-Wonder Bookstore,online,PIM,4,19,24,4594313
-Wonder Bookstore,store,HUBLIFE,4,19,8,1125680
-Wonder Bookstore,store,ASHTA,4,19,40,10314750
-Wonder Bookstore,store,BALI-TSM,4,19,16,4066600
-Wonder Bookstore,online,ASHTA,4,19,12,2290238
-Wonder Bookstore,store,PIM,4,19,33,7096040
-Wonder Bookstore,store,JKT-TSM,4,20,22,3955080
-Wonder Bookstore,online,JKT-TSM,4,20,8,1559993
-Wonder Bookstore,store,PIM,4,20,46,10222240
-Wonder Bookstore,online,ONLINE,4,20,10,1451715
-Wonder Bookstore,store,ASHTA,4,20,43,14410940
-Wonder Bookstore,online,PIM,4,20,21,3902767
-Wonder Bookstore,store,BALI-TSM,4,20,13,2407400
-Wonder Bookstore,online,BALI-BERAWA,4,20,14,2308200
-Sinar Starbooks,online,ONLINE,4,20,8,2466225
-Wonder Bookstore,store,HUBLIFE,4,20,8,2326440
-Wonder Bookstore,online,ASHTA,4,20,14,3808358
-Wonder Bookstore,online,ONLINE,4,21,9,1218118
-Wonder Bookstore,store,PIM,4,21,37,8279880
-Wonder Bookstore,online,JKT-TSM,4,21,11,1430369
-Sinar Starbooks,online,ONLINE,4,21,5,1871740
-Wonder Bookstore,online,PIM,4,21,15,3081145
-Wonder Bookstore,online,ASHTA,4,21,16,2794754
-Sinar Starbooks,online,ONLINE,4,22,6,2041209
-Wonder Bookstore,online,PIM,4,22,19,4871823
-Wonder Bookstore,online,BALI-BERAWA,4,22,4,639001
-Wonder Bookstore,online,JKT-TSM,4,22,11,1472780
-Wonder Bookstore,online,ASHTA,4,22,8,1662429
-Wonder Bookstore,online,ONLINE,4,22,10,1734231
-Wonder Bookstore,online,JKT-TSM,4,23,5,1477813
-Wonder Bookstore,online,BALI-TSM,4,23,2,303915
 Wonder Bookstore,online,PIM,5,0,56,10973557
 Wonder Bookstore,online,JKT-TSM,5,0,26,5987855
 Wonder Bookstore,online,BALI-BERAWA,5,0,22,4142506
@@ -449,10 +277,10 @@ Wonder Bookstore,online,BALI-BERAWA,6,21,8,1906554
 Wonder Bookstore,online,ASHTA,6,21,23,5379551
 Wonder Bookstore,online,PIM,6,21,18,3554975
 Sinar Starbooks,online,ONLINE,6,21,8,7851455
-Wonder Bookstore,online,ONLINE,6,21,45,6385667
+Wonder Bookstore,online,ONLINE,6,21,45,6895150
 Wonder Bookstore,online,PIM,6,22,23,4499180
 Wonder Bookstore,online,JKT-TSM,6,22,10,1618302
-Wonder Bookstore,online,ONLINE,6,22,21,3045438
+Wonder Bookstore,online,ONLINE,6,22,21,3167924
 Sinar Starbooks,online,ONLINE,6,22,7,2576250
 Wonder Bookstore,online,HUBLIFE,6,22,3,401253
 Wonder Bookstore,online,HUBLIFE,6,23,7,939392
@@ -583,7 +411,7 @@ Wonder Bookstore,online,PIM,0,22,18,3552095
 Wonder Bookstore,online,ONLINE,0,22,22,5032870
 Wonder Bookstore,online,BALI-BERAWA,0,22,8,2585201
 Wonder Bookstore,online,HUBLIFE,1,0,2,488019
-Wonder Bookstore,online,ONLINE,1,0,15,1639565
+Wonder Bookstore,online,ONLINE,1,0,15,2020813
 Wonder Bookstore,online,PIM,1,1,4,1034771
 Wonder Bookstore,online,HUBLIFE,1,2,3,934880
 Wonder Bookstore,online,HUBLIFE,1,5,2,321844
@@ -758,7 +586,7 @@ Wonder Bookstore,store,BALI-BERAWA,2,12,24,4142500
 Wonder Bookstore,online,BALI-BERAWA,2,12,13,3049303
 Wonder Bookstore,store,BALI-TSM,2,12,11,2498580
 Wonder Bookstore,online,ONLINE,2,12,35,6959051
-Sinar Starbooks,online,ONLINE,2,12,39,19792125
+Sinar Starbooks,online,ONLINE,2,12,38,19649075
 Wonder Bookstore,online,BALI-TSM,2,12,13,2699124
 Wonder Bookstore,online,ONLINE,2,13,26,4969461
 Wonder Bookstore,store,PIM,2,13,31,7655220
@@ -770,7 +598,7 @@ Wonder Bookstore,store,BALI-TSM,2,13,11,2211920
 Wonder Bookstore,store,HUBLIFE,2,13,6,1124060
 Wonder Bookstore,online,PIM,2,13,29,9268557
 Sinar Starbooks,online,ONLINE,2,13,21,16959863
-Wonder Bookstore,online,ASHTA,2,13,22,4732759
+Wonder Bookstore,online,ASHTA,2,13,21,4553045
 Wonder Bookstore,store,PIM,2,14,33,8527760
 Wonder Bookstore,store,BALI-BERAWA,2,14,18,3986600
 Wonder Bookstore,online,ONLINE,2,14,31,4235243
@@ -779,7 +607,7 @@ Wonder Bookstore,online,PIM,2,14,41,8628846
 Wonder Bookstore,store,BALI-TSM,2,14,15,2629640
 Kikkerland,online,ONLINE,2,14,1,183920
 Wonder Bookstore,online,BALI-BERAWA,2,14,8,1056598
-Wonder Bookstore,online,ASHTA,2,14,19,3587497
+Wonder Bookstore,online,ASHTA,2,14,18,3287033
 Wonder Bookstore,store,ASHTA,2,15,39,9251900
 Wonder Bookstore,online,BALI-TSM,2,15,9,1580296
 Wonder Bookstore,online,ONLINE,2,15,25,4737368
@@ -812,7 +640,7 @@ Wonder Bookstore,store,BALI-BERAWA,2,18,29,5563600
 Wonder Bookstore,online,PIM,2,18,19,3567404
 Wonder Bookstore,online,ASHTA,2,18,15,2703923
 Wonder Bookstore,store,BALI-TSM,2,18,11,1591340
-Wonder Bookstore,online,ONLINE,2,18,20,3859263
+Wonder Bookstore,online,ONLINE,2,18,19,3729459
 Wonder Bookstore,store,HUBLIFE,2,19,10,2533400
 Wonder Bookstore,online,PIM,2,19,18,3611631
 Wonder Bookstore,store,ASHTA,2,19,27,5143780
@@ -834,10 +662,10 @@ Wonder Bookstore,store,ASHTA,2,21,28,8016100
 Wonder Bookstore,store,PIM,2,21,8,1151900
 Wonder Bookstore,online,JKT-TSM,2,21,14,2598394
 Wonder Bookstore,online,BALI-TSM,2,21,8,1047303
-Wonder Bookstore,online,ONLINE,2,21,40,5963168
+Wonder Bookstore,online,ONLINE,2,21,39,5681219
 Wonder Bookstore,online,ASHTA,2,21,30,5663255
-Wonder Bookstore,online,ONLINE,2,22,31,6098655
-Wonder Bookstore,online,HUBLIFE,2,22,9,2068840
+Wonder Bookstore,online,ONLINE,2,22,30,5959996
+Wonder Bookstore,online,HUBLIFE,2,22,8,1884040
 Wonder Bookstore,online,PIM,2,22,22,7092255
 Wonder Bookstore,online,ONLINE,2,23,22,3315729
 Sinar Starbooks,online,ONLINE,2,23,12,3789915
@@ -862,156 +690,252 @@ Wonder Bookstore,online,PIM,3,7,17,3196596
 Wonder Bookstore,online,ONLINE,3,7,15,2058859
 Wonder Bookstore,online,JKT-TSM,3,7,7,935320
 Wonder Bookstore,online,ASHTA,3,7,9,1477202
-Wonder Bookstore,store,BALI-BERAWA,3,8,10,1498600
+Wonder Bookstore,store,BALI-BERAWA,3,8,11,1640400
 Wonder Bookstore,online,JKT-TSM,3,8,6,809782
-Sinar Starbooks,online,ONLINE,3,9,13,4578515
-Wonder Bookstore,online,PIM,3,9,18,4023923
-Wonder Bookstore,online,JKT-TSM,3,10,8,1241710
-Wonder Bookstore,store,PIM,3,10,13,3486740
-Wonder Bookstore,online,PIM,3,10,15,3898844
-Wonder Bookstore,online,ONLINE,3,10,24,3852907
-Wonder Bookstore,store,ASHTA,3,10,18,4790230
-Wonder Bookstore,online,ASHTA,3,10,14,2774152
+Sinar Starbooks,online,ONLINE,3,9,14,4715095
+Wonder Bookstore,online,PIM,3,9,20,4274102
+Wonder Bookstore,online,JKT-TSM,3,10,9,1416594
+Wonder Bookstore,store,PIM,3,10,14,3743540
+Wonder Bookstore,online,PIM,3,10,18,4318252
+Wonder Bookstore,online,ONLINE,3,10,26,4108066
+Wonder Bookstore,store,ASHTA,3,10,23,6354370
+Wonder Bookstore,online,ASHTA,3,10,15,2912006
 Wonder Bookstore,online,ONLINE,3,11,29,5791014
-Wonder Bookstore,store,BALI-BERAWA,3,11,33,5095250
-Wonder Bookstore,online,PIM,3,11,26,4761460
-Wonder Bookstore,store,ASHTA,3,11,33,8238380
+Wonder Bookstore,store,BALI-BERAWA,3,11,39,5944270
+Wonder Bookstore,online,PIM,3,11,27,4935539
+Wonder Bookstore,store,ASHTA,3,11,39,9359380
 Wonder Bookstore,online,HUBLIFE,3,11,10,1857518
-Wonder Bookstore,store,BALI-TSM,3,11,7,1669990
-Wonder Bookstore,store,JKT-TSM,3,11,11,1736680
-Wonder Bookstore,store,PIM,3,11,27,7265105
-Wonder Bookstore,online,BALI-TSM,3,11,9,1870167
-Wonder Bookstore,online,ASHTA,3,11,17,4210896
-Wonder Bookstore,online,JKT-TSM,3,11,6,866774
-Wonder Bookstore,online,PIM,3,12,16,4152615
-Wonder Bookstore,online,ONLINE,3,12,22,4005056
-Wonder Bookstore,store,BALI-BERAWA,3,12,30,5800000
-Wonder Bookstore,store,PIM,3,12,17,4822980
-Wonder Bookstore,online,ASHTA,3,12,19,3863551
+Wonder Bookstore,store,BALI-TSM,3,11,8,1952590
+Wonder Bookstore,store,JKT-TSM,3,11,16,2418620
+Wonder Bookstore,store,PIM,3,11,31,10230605
+Wonder Bookstore,online,BALI-TSM,3,11,10,2019935
+Wonder Bookstore,online,ASHTA,3,11,19,4720770
+Wonder Bookstore,online,JKT-TSM,3,11,7,996578
+Wonder Bookstore,online,PIM,3,12,18,4689551
+Wonder Bookstore,online,ONLINE,3,12,24,4192053
+Wonder Bookstore,store,BALI-BERAWA,3,12,33,6867140
+Wonder Bookstore,store,PIM,3,12,20,5678020
+Wonder Bookstore,online,ASHTA,3,12,20,4107665
 Wonder Bookstore,online,JKT-TSM,3,12,10,1875120
-Wonder Bookstore,store,ASHTA,3,12,47,9039590
-Wonder Bookstore,store,BALI-TSM,3,12,5,2532500
-Wonder Bookstore,online,ASHTA,3,13,18,3358989
-Wonder Bookstore,store,ASHTA,3,13,46,10193350
-Wonder Bookstore,store,PIM,3,13,29,8612440
-Wonder Bookstore,store,BALI-TSM,3,13,16,4080740
-Wonder Bookstore,online,ONLINE,3,13,23,4080974
-Sinar Starbooks,online,ONLINE,3,13,16,7400740
-Wonder Bookstore,store,BALI-BERAWA,3,13,17,2011240
-Wonder Bookstore,online,BALI-BERAWA,3,13,6,1026646
-Wonder Bookstore,store,BALI-BERAWA,3,14,31,3121900
-Wonder Bookstore,online,ONLINE,3,14,19,2768843
-Wonder Bookstore,store,PIM,3,14,34,8387510
+Wonder Bookstore,store,ASHTA,3,12,51,9840790
+Wonder Bookstore,store,BALI-TSM,3,12,6,2654300
+Wonder Bookstore,online,ASHTA,3,13,19,3487988
+Wonder Bookstore,store,ASHTA,3,13,49,10918030
+Wonder Bookstore,store,PIM,3,13,37,12005940
+Wonder Bookstore,store,BALI-TSM,3,13,17,4265740
+Wonder Bookstore,online,ONLINE,3,13,24,4317843
+Sinar Starbooks,online,ONLINE,3,13,17,7812980
+Wonder Bookstore,store,BALI-BERAWA,3,13,19,2269040
+Wonder Bookstore,online,BALI-BERAWA,3,13,7,1137130
+Wonder Bookstore,store,BALI-BERAWA,3,14,35,4099900
+Wonder Bookstore,online,ONLINE,3,14,20,2841492
+Wonder Bookstore,store,PIM,3,14,36,9443330
 Wonder Bookstore,store,HUBLIFE,3,14,3,349000
-Wonder Bookstore,online,PIM,3,14,16,3255644
-Wonder Bookstore,online,ASHTA,3,14,13,2066214
-Wonder Bookstore,online,JKT-TSM,3,14,10,1394108
-Wonder Bookstore,store,JKT-TSM,3,14,11,1370920
-Wonder Bookstore,store,PIM,3,15,34,10040440
-Wonder Bookstore,online,ONLINE,3,15,18,3426919
-Wonder Bookstore,store,BALI-BERAWA,3,15,28,8092880
-Wonder Bookstore,online,PIM,3,15,12,1720885
+Wonder Bookstore,online,PIM,3,14,20,4107965
+Wonder Bookstore,online,ASHTA,3,14,15,2416626
+Wonder Bookstore,online,JKT-TSM,3,14,11,1541622
+Wonder Bookstore,store,JKT-TSM,3,14,13,2019960
+Wonder Bookstore,store,PIM,3,15,40,10735860
+Wonder Bookstore,online,ONLINE,3,15,19,3652518
+Wonder Bookstore,store,BALI-BERAWA,3,15,33,8663900
+Wonder Bookstore,online,PIM,3,15,13,1786289
 Wonder Bookstore,online,BALI-BERAWA,3,15,12,1674376
-Wonder Bookstore,online,ASHTA,3,15,6,1063890
-Wonder Bookstore,store,HUBLIFE,3,15,6,1358960
-Wonder Bookstore,store,ASHTA,3,15,33,8770190
+Wonder Bookstore,online,ASHTA,3,15,9,2051095
+Wonder Bookstore,store,HUBLIFE,3,15,8,1667480
+Wonder Bookstore,store,ASHTA,3,15,47,11462680
 Wonder Bookstore,online,HUBLIFE,3,15,3,377148
-Wonder Bookstore,store,BALI-BERAWA,3,16,21,2685400
+Wonder Bookstore,store,BALI-BERAWA,3,16,23,2743200
 Wonder Bookstore,store,BALI-TSM,3,16,14,3106830
 Wonder Bookstore,online,ONLINE,3,16,18,3323571
-Wonder Bookstore,store,HUBLIFE,3,16,4,486320
-Sinar Starbooks,online,ONLINE,3,16,13,3177336
-Wonder Bookstore,store,ASHTA,3,16,43,10628940
+Wonder Bookstore,store,HUBLIFE,3,16,5,582120
+Sinar Starbooks,online,ONLINE,3,16,15,3689196
+Wonder Bookstore,store,ASHTA,3,16,50,12062840
 Wonder Bookstore,store,JKT-TSM,3,16,6,1515800
 Wonder Bookstore,online,PIM,3,16,14,4650127
-Wonder Bookstore,online,ASHTA,3,16,14,2819233
-Wonder Bookstore,store,PIM,3,16,25,4341100
-Wonder Bookstore,store,JKT-TSM,3,17,5,1330740
+Wonder Bookstore,online,ASHTA,3,16,15,2973187
+Wonder Bookstore,store,PIM,3,16,33,5994100
+Wonder Bookstore,store,JKT-TSM,3,17,7,1790680
 Wonder Bookstore,online,BALI-BERAWA,3,17,5,1705829
 Wonder Bookstore,online,HUBLIFE,3,17,5,685399
-Wonder Bookstore,online,ASHTA,3,17,14,2996953
-Wonder Bookstore,store,ASHTA,3,17,34,8494320
-Wonder Bookstore,online,JKT-TSM,3,17,7,1341531
-Wonder Bookstore,store,PIM,3,17,24,5512040
-Wonder Bookstore,online,ONLINE,3,17,14,2558023
+Wonder Bookstore,online,ASHTA,3,17,18,3820116
+Wonder Bookstore,store,ASHTA,3,17,41,9730480
+Wonder Bookstore,online,JKT-TSM,3,17,8,1418205
+Wonder Bookstore,store,PIM,3,17,32,7253580
+Wonder Bookstore,online,ONLINE,3,17,15,2788683
 Wonder Bookstore,store,BALI-BERAWA,3,17,14,4216060
-Wonder Bookstore,store,BALI-TSM,3,17,11,3007060
-Wonder Bookstore,store,BALI-TSM,3,18,18,3558200
-Wonder Bookstore,online,PIM,3,18,19,4907104
+Wonder Bookstore,store,BALI-TSM,3,17,14,3440560
+Wonder Bookstore,store,BALI-TSM,3,18,20,4030600
+Wonder Bookstore,online,PIM,3,18,21,5998838
 Wonder Bookstore,store,HUBLIFE,3,18,4,511140
-Wonder Bookstore,store,PIM,3,18,26,6012930
+Wonder Bookstore,store,PIM,3,18,29,8258630
 Wonder Bookstore,online,BALI-TSM,3,18,5,776771
-Wonder Bookstore,store,JKT-TSM,3,18,13,2128060
+Wonder Bookstore,store,JKT-TSM,3,18,14,2241660
 Wonder Bookstore,online,HUBLIFE,3,18,6,1101082
-Wonder Bookstore,store,ASHTA,3,19,54,12010520
+Wonder Bookstore,store,ASHTA,3,19,60,13379460
 Wonder Bookstore,online,HUBLIFE,3,19,9,1266654
-Wonder Bookstore,store,HUBLIFE,3,19,4,728020
-Wonder Bookstore,store,PIM,3,19,19,5985260
-Wonder Bookstore,online,ASHTA,3,19,6,950732
-Wonder Bookstore,store,JKT-TSM,3,19,7,2012190
+Wonder Bookstore,store,HUBLIFE,3,19,7,2112420
+Wonder Bookstore,store,PIM,3,19,21,6354960
+Wonder Bookstore,online,ASHTA,3,19,7,1088586
+Wonder Bookstore,store,JKT-TSM,3,19,8,2189310
 Wonder Bookstore,online,BALI-BERAWA,3,19,9,2051108
 Wonder Bookstore,online,ONLINE,3,19,22,3437174
-Wonder Bookstore,online,PIM,3,19,22,4440334
-Wonder Bookstore,online,ASHTA,3,20,14,3080588
-Wonder Bookstore,store,ASHTA,3,20,31,8662220
+Wonder Bookstore,online,PIM,3,19,23,4723571
+Wonder Bookstore,online,ASHTA,3,20,16,3522658
+Wonder Bookstore,store,ASHTA,3,20,49,12188760
 Wonder Bookstore,online,HUBLIFE,3,20,6,647866
 Wonder Bookstore,online,PIM,3,20,14,2640535
-Wonder Bookstore,online,JKT-TSM,3,20,5,1086187
+Wonder Bookstore,online,JKT-TSM,3,20,6,1215991
 Wonder Bookstore,online,ONLINE,3,20,33,5499674
 Wonder Bookstore,online,BALI-BERAWA,3,20,5,1294791
 Sinar Starbooks,online,ONLINE,3,20,13,4385156
-Wonder Bookstore,store,BALI-TSM,3,20,7,1309620
-Wonder Bookstore,store,PIM,3,20,15,4658900
+Wonder Bookstore,store,BALI-TSM,3,20,8,1491420
+Wonder Bookstore,store,PIM,3,20,18,4949600
 Sinar Starbooks,online,ONLINE,3,21,10,2148655
 Wonder Bookstore,online,ASHTA,3,21,18,4684521
-Wonder Bookstore,online,PIM,3,21,13,2420061
-Wonder Bookstore,store,ASHTA,3,21,19,6609280
-Wonder Bookstore,store,HUBLIFE,3,21,6,330040
-Wonder Bookstore,online,JKT-TSM,3,21,5,589474
+Wonder Bookstore,online,PIM,3,21,15,2684982
+Wonder Bookstore,store,ASHTA,3,21,26,7585700
+Wonder Bookstore,store,HUBLIFE,3,21,8,569840
+Wonder Bookstore,online,JKT-TSM,3,21,6,849584
 Wonder Bookstore,online,ONLINE,3,21,39,7009574
-Wonder Bookstore,store,PIM,3,21,14,2831080
-Wonder Bookstore,online,ASHTA,3,22,12,2148950
+Wonder Bookstore,store,PIM,3,21,17,3382680
+Wonder Bookstore,online,ASHTA,3,22,13,2277949
 Wonder Bookstore,online,ONLINE,3,22,21,3306220
-Wonder Bookstore,online,PIM,3,22,14,6679236
+Wonder Bookstore,online,PIM,3,22,19,7447989
 Wonder Bookstore,online,JKT-TSM,3,22,7,1293290
 Wonder Bookstore,online,ONLINE,3,23,15,3081012
 Wonder Bookstore,online,ASHTA,3,23,7,1769613
-Wonder Bookstore,online,PIM,3,23,14,2093920
+Wonder Bookstore,online,PIM,3,23,18,2981826
 Wonder Bookstore,online,HUBLIFE,3,23,5,786942
-Wonder Bookstore,online,BALI-BERAWA,4,1,4,615767
+Wonder Bookstore,online,ASHTA,4,0,26,5127170
+Sinar Starbooks,online,ONLINE,4,0,7,1292995
+Wonder Bookstore,online,BALI-BERAWA,4,0,9,2405024
+Wonder Bookstore,online,ONLINE,4,0,12,1458591
+Wonder Bookstore,online,JKT-TSM,4,1,5,899739
+Wonder Bookstore,online,BALI-BERAWA,4,1,6,882181
+Wonder Bookstore,online,PIM,4,2,4,602863
+Wonder Bookstore,online,ASHTA,4,3,2,266048
 Wonder Bookstore,online,ASHTA,4,4,1,94384
-Wonder Bookstore,online,BALI-BERAWA,4,4,1,197424
+Wonder Bookstore,online,BALI-BERAWA,4,4,2,337500
 Wonder Bookstore,online,ASHTA,4,5,4,564223
-Wonder Bookstore,store,BALI-BERAWA,4,6,14,0
+Wonder Bookstore,online,PIM,4,6,19,4397827
+Wonder Bookstore,store,BALI-BERAWA,4,6,15,0
 Wonder Bookstore,online,ONLINE,4,7,14,2593603
 Wonder Bookstore,store,BALI-BERAWA,4,7,14,1657000
+Wonder Bookstore,online,JKT-TSM,4,8,12,1877857
+Wonder Bookstore,online,ONLINE,4,8,22,4376715
+Wonder Bookstore,online,PIM,4,8,26,5941247
+Wonder Bookstore,online,BALI-BERAWA,4,8,6,1239305
+Wonder Bookstore,online,ASHTA,4,8,19,3996187
 Wonder Bookstore,online,BALI-TSM,4,8,3,508862
-Sinar Starbooks,online,ONLINE,4,8,5,1594650
+Sinar Starbooks,online,ONLINE,4,8,6,1729005
+Wonder Bookstore,online,ONLINE,4,9,20,3694263
+Wonder Bookstore,online,ASHTA,4,9,15,4979768
 Wonder Bookstore,store,BALI-TSM,4,9,3,1236460
+Wonder Bookstore,online,JKT-TSM,4,9,6,861232
+Wonder Bookstore,online,BALI-TSM,4,9,4,427471
+Wonder Bookstore,online,PIM,4,9,19,3798892
 Sinar Starbooks,online,ONLINE,4,9,10,2199260
+Wonder Bookstore,online,ASHTA,4,10,17,4140245
 Wonder Bookstore,store,BALI-TSM,4,10,13,2616900
+Wonder Bookstore,online,ONLINE,4,10,17,2804028
+Wonder Bookstore,store,BALI-BERAWA,4,10,29,3071130
 Sinar Starbooks,online,ONLINE,4,10,12,3854395
+Wonder Bookstore,store,ASHTA,4,10,15,3357120
 Wonder Bookstore,online,BALI-TSM,4,10,6,1506499
+Wonder Bookstore,online,ONLINE,4,11,21,4919535
+Wonder Bookstore,online,ASHTA,4,11,14,2353661
+Wonder Bookstore,online,HUBLIFE,4,11,3,232731
+Wonder Bookstore,store,ASHTA,4,11,39,9267740
+Wonder Bookstore,online,BALI-BERAWA,4,11,7,1403792
+Wonder Bookstore,store,PIM,4,11,26,5454690
 Wonder Bookstore,store,HUBLIFE,4,11,11,1658720
 Wonder Bookstore,store,JKT-TSM,4,11,10,1739780
+Wonder Bookstore,store,BALI-TSM,4,11,6,846740
+Wonder Bookstore,online,PIM,4,11,17,3731247
+Wonder Bookstore,online,JKT-TSM,4,11,10,1197912
+Wonder Bookstore,store,BALI-BERAWA,4,11,27,7502890
+Wonder Bookstore,store,PIM,4,12,39,10634450
+Wonder Bookstore,online,PIM,4,12,14,4798513
+Wonder Bookstore,store,ASHTA,4,12,64,17699960
+Wonder Bookstore,online,ASHTA,4,12,13,2332140
+Wonder Bookstore,online,BALI-BERAWA,4,12,8,1905885
+Wonder Bookstore,online,JKT-TSM,4,12,13,2720496
+Wonder Bookstore,online,ONLINE,4,12,22,3973266
+Wonder Bookstore,online,BALI-TSM,4,12,5,1237797
+Wonder Bookstore,store,BALI-BERAWA,4,12,16,2621320
+Sinar Starbooks,online,ONLINE,4,12,11,2731911
+Wonder Bookstore,online,ONLINE,4,13,18,2929963
+Wonder Bookstore,online,PIM,4,13,27,5969118
 Wonder Bookstore,online,BALI-TSM,4,13,8,1335828
+Wonder Bookstore,online,JKT-TSM,4,13,11,1822848
+Wonder Bookstore,store,JKT-TSM,4,13,6,1471780
+Wonder Bookstore,online,ASHTA,4,13,10,2155861
 Wonder Bookstore,store,BALI-TSM,4,13,14,3321020
+Wonder Bookstore,store,PIM,4,13,41,8711440
+Wonder Bookstore,store,ASHTA,4,14,43,13446960
+Wonder Bookstore,store,BALI-BERAWA,4,14,25,8453620
+Wonder Bookstore,online,ASHTA,4,14,18,3831747
+Wonder Bookstore,online,PIM,4,14,25,5658067
+Wonder Bookstore,store,PIM,4,14,36,8154610
+Wonder Bookstore,online,BALI-TSM,4,14,4,944345
+Wonder Bookstore,store,JKT-TSM,4,14,13,2599340
+Wonder Bookstore,online,PIM,4,15,18,3661298
+Wonder Bookstore,store,BALI-BERAWA,4,15,17,2333100
+Wonder Bookstore,store,HUBLIFE,4,15,7,2943620
+Wonder Bookstore,store,ASHTA,4,15,52,10939840
 Wonder Bookstore,store,JKT-TSM,4,15,6,1190200
 Wonder Bookstore,store,BALI-TSM,4,15,14,1830900
+Wonder Bookstore,online,ONLINE,4,15,12,1898533
+Wonder Bookstore,store,PIM,4,15,31,6861340
 Wonder Bookstore,online,BALI-TSM,4,15,3,242097
+Wonder Bookstore,store,ASHTA,4,16,40,11774230
+Wonder Bookstore,store,PIM,4,16,23,5561700
 Wonder Bookstore,online,HUBLIFE,4,16,2,392464
 Wonder Bookstore,online,JKT-TSM,4,16,6,1080250
 Wonder Bookstore,store,BALI-BERAWA,4,16,20,4041910
+Wonder Bookstore,online,PIM,4,16,16,2566443
 Wonder Bookstore,store,JKT-TSM,4,16,13,2403860
+Wonder Bookstore,online,BALI-TSM,4,16,3,654901
+Wonder Bookstore,store,BALI-TSM,4,16,12,2944964
 Wonder Bookstore,online,ASHTA,4,16,8,1090466
 Wonder Bookstore,store,BALI-TSM,4,17,12,4021200
+Wonder Bookstore,store,ASHTA,4,17,45,10809440
+Wonder Bookstore,store,BALI-BERAWA,4,17,12,2138320
+Wonder Bookstore,online,ASHTA,4,17,14,2637162
+Wonder Bookstore,store,PIM,4,17,30,8274800
 Wonder Bookstore,online,BALI-TSM,4,17,4,983270
+Wonder Bookstore,online,ONLINE,4,17,10,1414855
+Wonder Bookstore,store,ASHTA,4,18,38,7416750
+Wonder Bookstore,store,HUBLIFE,4,18,5,774410
 Wonder Bookstore,online,ASHTA,4,18,5,616820
+Sinar Starbooks,online,ONLINE,4,18,7,1607900
+Wonder Bookstore,online,PIM,4,18,12,2310203
+Wonder Bookstore,store,BALI-TSM,4,18,9,3199520
+Wonder Bookstore,store,PIM,4,18,31,10095510
+Wonder Bookstore,online,PIM,4,19,17,2867579
+Wonder Bookstore,store,ASHTA,4,19,39,10204150
+Wonder Bookstore,store,PIM,4,19,31,6434800
+Sinar Starbooks,online,ONLINE,4,19,6,1441900
+Wonder Bookstore,store,HUBLIFE,4,19,6,886060
 Wonder Bookstore,online,JKT-TSM,4,19,10,1310063
+Wonder Bookstore,online,ASHTA,4,19,10,1845003
 Wonder Bookstore,online,ONLINE,4,19,6,2316538
+Wonder Bookstore,online,HUBLIFE,4,19,5,784291
+Wonder Bookstore,store,PIM,4,20,40,9382840
+Wonder Bookstore,online,ASHTA,4,20,13,3699790
+Wonder Bookstore,store,JKT-TSM,4,20,20,3083280
+Wonder Bookstore,store,BALI-TSM,4,20,12,2245600
+Wonder Bookstore,online,PIM,4,20,19,3580147
+Wonder Bookstore,store,ASHTA,4,20,41,13167940
 Wonder Bookstore,store,HUBLIFE,4,21,5,1234000
+Wonder Bookstore,store,PIM,4,21,35,7777880
 Wonder Bookstore,store,ASHTA,4,21,26,5390880
+Wonder Bookstore,online,ASHTA,4,21,14,2510014
+Wonder Bookstore,online,PIM,4,21,13,2352391
+Wonder Bookstore,online,ONLINE,4,21,6,807069
 Wonder Bookstore,online,HUBLIFE,4,22,8,1232741
+Wonder Bookstore,online,ASHTA,4,22,7,1542237
+Wonder Bookstore,online,JKT-TSM,4,22,10,1346470
 Wonder Bookstore,online,ASHTA,4,23,7,1186213
 Wonder Bookstore,online,HUBLIFE,4,23,5,815254
 Sinar Starbooks,online,ONLINE,4,23,4,905880
@@ -1148,7 +1072,7 @@ Wonder Bookstore,store,ASHTA,0,21,14,5606750
 Sinar Starbooks,online,ONLINE,0,21,10,2195285
 Wonder Bookstore,store,PIM,0,21,15,4457350
 Wonder Bookstore,online,ASHTA,0,22,12,1739720
-Wonder Bookstore,online,ONLINE,0,23,15,3059945
+Wonder Bookstore,online,ONLINE,0,23,15,3305681
 Wonder Bookstore,online,JKT-TSM,0,23,3,218872
 Wonder Bookstore,online,PIM,0,23,7,1263804
 Wonder Bookstore,online,ONLINE,1,1,3,470846
@@ -1231,7 +1155,7 @@ Sinar Starbooks,online,ONLINE,2,14,27,8470868
 Wonder Bookstore,store,JKT-TSM,2,15,14,2333460
 Sinar Starbooks,online,ONLINE,2,15,18,6033200
 Wonder Bookstore,store,BALI-BERAWA,2,15,18,4574640
-Wonder Bookstore,online,ASHTA,2,15,27,5328347
+Wonder Bookstore,online,ASHTA,2,15,26,5223498
 Wonder Bookstore,store,BALI-TSM,2,15,7,1202250
 Wonder Bookstore,store,HUBLIFE,2,15,4,936500
 Sinar Starbooks,online,ONLINE,2,16,18,4342075
@@ -1246,71 +1170,94 @@ Wonder Bookstore,online,BALI-TSM,2,19,6,909759
 Wonder Bookstore,store,ASHTA,2,20,28,6600100
 Sinar Starbooks,online,ONLINE,2,21,10,2932005
 Wonder Bookstore,online,PIM,2,21,32,6239791
-Wonder Bookstore,online,ASHTA,2,22,22,4897622
+Wonder Bookstore,online,ASHTA,2,22,21,4553688
 Wonder Bookstore,online,JKT-TSM,2,22,9,1851808
-Wonder Bookstore,online,ASHTA,2,23,9,1691543
-Wonder Bookstore,online,ONLINE,3,2,6,815781
+Wonder Bookstore,online,ASHTA,2,23,8,1585245
+Wonder Bookstore,online,ONLINE,3,2,5,686782
 Wonder Bookstore,online,ASHTA,3,2,2,176218
 Wonder Bookstore,online,JKT-TSM,3,5,1,294024
 Wonder Bookstore,online,ASHTA,3,5,2,459731
 Wonder Bookstore,online,BALI-BERAWA,3,5,3,327945
 Wonder Bookstore,online,BALI-TSM,3,7,6,1593998
-Wonder Bookstore,online,ONLINE,3,8,19,4331965
-Wonder Bookstore,online,ASHTA,3,8,10,2265191
-Wonder Bookstore,online,HUBLIFE,3,8,5,900236
+Wonder Bookstore,online,ONLINE,3,8,20,4623413
+Wonder Bookstore,online,ASHTA,3,8,14,3397886
+Wonder Bookstore,online,HUBLIFE,3,8,6,1047750
 Wonder Bookstore,store,JKT-TSM,3,8,1,155520
-Wonder Bookstore,online,ASHTA,3,9,10,2040760
+Wonder Bookstore,online,ASHTA,3,9,11,2222084
 Wonder Bookstore,store,JKT-TSM,3,9,5,693000
 Wonder Bookstore,online,BALI-TSM,3,9,7,1511263
 Wonder Bookstore,online,ONLINE,3,9,22,4733868
 Kikkerland,online,ONLINE,3,9,2,286520
 Wonder Bookstore,store,JKT-TSM,3,10,6,1004340
-Wonder Bookstore,store,BALI-BERAWA,3,10,12,3099420
-Sinar Starbooks,online,ONLINE,3,11,13,8735591
+Wonder Bookstore,store,BALI-BERAWA,3,10,15,4240820
+Sinar Starbooks,online,ONLINE,3,11,15,9168911
 Wonder Bookstore,online,BALI-TSM,3,12,5,1203295
 Wonder Bookstore,store,HUBLIFE,3,12,6,2216440
 Wonder Bookstore,store,PAMERAN JKT-TSM,3,13,23,3516320
 Wonder Bookstore,store,JKT-TSM,3,13,4,592920
-Wonder Bookstore,online,PIM,3,13,23,4269351
-Wonder Bookstore,store,HUBLIFE,3,13,7,933090
-Wonder Bookstore,store,ASHTA,3,14,37,9732060
+Wonder Bookstore,online,PIM,3,13,25,4641596
+Wonder Bookstore,store,HUBLIFE,3,13,8,1113630
+Wonder Bookstore,store,ASHTA,3,14,49,11586280
 Wonder Bookstore,online,HUBLIFE,3,14,2,471248
-Wonder Bookstore,store,BALI-TSM,3,15,9,2615220
+Wonder Bookstore,store,BALI-TSM,3,15,10,2804020
 Wonder Bookstore,online,JKT-TSM,3,15,7,1303546
-Sinar Starbooks,online,ONLINE,3,15,11,4787800
+Sinar Starbooks,online,ONLINE,3,15,12,4959030
 Wonder Bookstore,online,BALI-BERAWA,3,16,4,853257
 Wonder Bookstore,online,JKT-TSM,3,16,5,736290
 Sinar Starbooks,online,ONLINE,3,17,13,3220920
-Wonder Bookstore,store,HUBLIFE,3,17,3,295300
+Wonder Bookstore,store,HUBLIFE,3,17,5,824320
 Wonder Bookstore,online,ASHTA,3,18,12,2030006
-Wonder Bookstore,store,BALI-BERAWA,3,18,17,2829600
-Wonder Bookstore,online,BALI-BERAWA,3,18,8,1158214
+Wonder Bookstore,store,BALI-BERAWA,3,18,19,3238400
+Wonder Bookstore,online,BALI-BERAWA,3,18,10,1610034
 Wonder Bookstore,online,ONLINE,3,18,7,908704
-Wonder Bookstore,online,JKT-TSM,3,18,9,1594937
-Wonder Bookstore,store,BALI-TSM,3,19,9,3188820
+Wonder Bookstore,online,JKT-TSM,3,18,10,1749597
+Wonder Bookstore,store,BALI-TSM,3,19,11,3517420
 Sinar Starbooks,online,ONLINE,3,19,8,1500835
 Wonder Bookstore,online,BALI-TSM,3,20,3,567503
 Wonder Bookstore,online,BALI-TSM,3,22,3,568122
 Sinar Starbooks,online,ONLINE,3,22,10,2505249
 Wonder Bookstore,online,BALI-TSM,3,23,2,290198
-Wonder Bookstore,online,BALI-TSM,4,0,3,552827
+Wonder Bookstore,online,BALI-TSM,4,0,6,1577513
+Sinar Starbooks,online,ONLINE,4,1,2,264375
 Wonder Bookstore,online,HUBLIFE,4,5,3,440801
-Wonder Bookstore,store,BALI-BERAWA,4,5,4,0
+Wonder Bookstore,store,BALI-BERAWA,4,5,6,0
+Wonder Bookstore,online,PIM,4,7,7,1908084
 Wonder Bookstore,store,PAMERAN JKT-TSM,4,8,7,1043380
+Wonder Bookstore,store,PAMERAN JKT-TSM,4,9,8,1134420
+Wonder Bookstore,store,BALI-BERAWA,4,9,15,1864800
 Wonder Bookstore,online,HUBLIFE,4,9,6,995138
+Wonder Bookstore,store,PAMERAN JKT-TSM,4,10,7,1509660
+Wonder Bookstore,online,BALI-BERAWA,4,10,5,988575
+Wonder Bookstore,store,PIM,4,10,20,4947990
+Wonder Bookstore,store,PAMERAN JKT-TSM,4,11,18,2335480
 Wonder Bookstore,online,BALI-TSM,4,11,5,686372
+Wonder Bookstore,store,BALI-TSM,4,12,16,3390040
+Wonder Bookstore,store,PAMERAN JKT-TSM,4,12,27,3054740
+Wonder Bookstore,store,ASHTA,4,13,57,11861130
 Wonder Bookstore,store,HUBLIFE,4,13,6,1084420
 Wonder Bookstore,store,BALI-BERAWA,4,13,31,4163460
+Sinar Starbooks,online,ONLINE,4,14,17,6243630
 Wonder Bookstore,online,ONLINE,4,14,11,2659381
+Wonder Bookstore,store,HUBLIFE,4,14,2,470520
+Wonder Bookstore,online,HUBLIFE,4,14,9,1359340
 Wonder Bookstore,online,ASHTA,4,15,10,2464660
 Wonder Bookstore,online,BALI-BERAWA,4,16,3,529880
+Wonder Bookstore,store,JKT-TSM,4,17,12,2657380
 Wonder Bookstore,online,BALI-BERAWA,4,17,8,1342804
+Wonder Bookstore,store,HUBLIFE,4,17,4,2201620
+Wonder Bookstore,store,BALI-BERAWA,4,18,17,1453700
+Wonder Bookstore,online,BALI-BERAWA,4,18,6,1198076
+Wonder Bookstore,store,JKT-TSM,4,18,15,2609625
 Wonder Bookstore,online,BALI-TSM,4,19,5,1136622
 Wonder Bookstore,online,BALI-BERAWA,4,19,8,1819741
 Wonder Bookstore,store,JKT-TSM,4,19,11,1768660
+Wonder Bookstore,store,HUBLIFE,4,20,6,2127000
 Wonder Bookstore,online,BALI-TSM,4,20,4,588163
 Wonder Bookstore,store,JKT-TSM,4,21,8,2209740
 Wonder Bookstore,online,BALI-TSM,4,21,3,510731
+Wonder Bookstore,online,ONLINE,4,22,9,1564371
+Wonder Bookstore,online,PIM,4,22,18,4291311
+Wonder Bookstore,online,BALI-BERAWA,4,22,3,474453
 Wonder Bookstore,online,ONLINE,5,0,53,8145070
 Wonder Bookstore,online,ASHTA,5,0,37,7358111
 Wonder Bookstore,online,HUBLIFE,5,0,26,4373031
@@ -1351,7 +1298,7 @@ Wonder Bookstore,online,ASHTA,5,12,22,4438731
 Wonder Bookstore,online,BALI-BERAWA,5,12,6,1440324
 Wonder Bookstore,online,BALI-BERAWA,5,13,9,1545181
 Wonder Bookstore,online,ASHTA,5,13,15,3173428
-Wonder Bookstore,online,JKT-TSM,5,13,12,1691670
+Wonder Bookstore,online,JKT-TSM,5,13,11,1586821
 Wonder Bookstore,online,BALI-TSM,5,13,4,880559
 Wonder Bookstore,store,HUBLIFE,5,13,9,924500
 Wonder Bookstore,online,JKT-TSM,5,14,8,1004573
@@ -1488,32 +1435,47 @@ Sinar Starbooks,online,ONLINE,3,2,6,2259990
 Wonder Bookstore,online,JKT-TSM,3,3,1,145099
 Sinar Starbooks,online,ONLINE,3,5,2,982120
 Sinar Starbooks,online,ONLINE,3,6,2,441860
-Wonder Bookstore,online,BALI-BERAWA,3,8,9,1792514
-Sinar Starbooks,online,ONLINE,3,8,5,2018504
-Wonder Bookstore,store,BALI-BERAWA,3,9,15,1034600
+Wonder Bookstore,online,BALI-BERAWA,3,8,10,2009902
+Sinar Starbooks,online,ONLINE,3,8,6,2533154
+Wonder Bookstore,store,BALI-BERAWA,3,9,16,2136800
 Wonder Bookstore,store,HUBLIFE,3,9,1,90000
 Wonder Bookstore,online,HUBLIFE,3,9,8,1833023
-Sinar Starbooks,online,ONLINE,3,10,8,2018016
+Sinar Starbooks,online,ONLINE,3,10,10,2498596
 Wonder Bookstore,online,BALI-BERAWA,3,10,8,956593
-Wonder Bookstore,store,BALI-TSM,3,10,5,3019900
+Wonder Bookstore,store,BALI-TSM,3,10,6,3193700
 Sinar Starbooks,online,ONLINE,3,12,9,2797110
 Wonder Bookstore,online,HUBLIFE,3,12,9,1411977
-Wonder Bookstore,online,BALI-BERAWA,3,12,12,1463278
-Wonder Bookstore,online,JKT-TSM,3,13,7,965892
+Wonder Bookstore,online,BALI-BERAWA,3,12,14,2051061
+Wonder Bookstore,online,JKT-TSM,3,13,8,1141452
 Sinar Starbooks,online,ONLINE,3,14,14,8191631
 Wonder Bookstore,online,HUBLIFE,3,16,1,190823
 Wonder Bookstore,online,PIM,3,17,12,2227751
 Sinar Starbooks,online,ONLINE,3,18,7,2187345
-Wonder Bookstore,store,ASHTA,3,18,37,9741610
+Wonder Bookstore,store,ASHTA,3,18,45,11295610
 Kikkerland,online,ONLINE,3,18,1,134710
-Wonder Bookstore,store,HUBLIFE,3,20,5,769200
-Wonder Bookstore,store,JKT-TSM,3,20,12,1653570
-Wonder Bookstore,store,JKT-TSM,3,21,5,759520
+Wonder Bookstore,store,HUBLIFE,3,20,7,935600
+Wonder Bookstore,store,JKT-TSM,3,20,13,2104920
+Wonder Bookstore,store,JKT-TSM,3,21,6,778420
 Wonder Bookstore,online,HUBLIFE,3,21,5,985276
+Wonder Bookstore,online,PIM,4,5,3,560072
 Wonder Bookstore,online,HUBLIFE,4,6,2,227979
-Wonder Bookstore,online,ASHTA,4,7,8,1329153
+Wonder Bookstore,online,ONLINE,4,6,8,1424866
+Wonder Bookstore,online,BALI-BERAWA,4,6,3,342640
+Wonder Bookstore,online,JKT-TSM,4,7,9,1888594
+Wonder Bookstore,online,ASHTA,4,7,9,1767738
 Wonder Bookstore,store,BALI-BERAWA,4,8,15,5263790
+Wonder Bookstore,online,HUBLIFE,4,8,3,505944
+Wonder Bookstore,online,PIM,4,10,26,6253989
+Sinar Starbooks,online,ONLINE,4,11,11,4165075
+Wonder Bookstore,store,JKT-TSM,4,12,9,1788130
+Sinar Starbooks,online,ONLINE,4,13,14,5314715
+Wonder Bookstore,store,BALI-TSM,4,14,6,802190
+Sinar Starbooks,online,ONLINE,4,15,5,2036910
 Wonder Bookstore,store,HUBLIFE,4,16,7,997440
+Wonder Bookstore,online,ONLINE,4,16,6,1007976
+Wonder Bookstore,online,PIM,4,17,11,2764779
+Wonder Bookstore,store,BALI-TSM,4,19,15,3561000
+Wonder Bookstore,online,ONLINE,4,20,8,1001394
 Wonder Bookstore,online,HUBLIFE,4,21,3,327266
 Wonder Bookstore,online,ONLINE,4,23,4,612303
 Wonder Bookstore,online,PIM,5,2,6,1074273
@@ -1590,42 +1552,51 @@ Wonder Bookstore,online,HUBLIFE,2,17,11,1920232
 Wonder Bookstore,store,JKT-TSM,2,18,17,4060330
 Wonder Bookstore,online,HUBLIFE,2,19,3,367409
 Wonder Bookstore,store,BALI-TSM,2,20,2,174000
-Wonder Bookstore,online,BALI-BERAWA,2,20,8,1720814
+Wonder Bookstore,online,BALI-BERAWA,2,20,7,1586180
 Wonder Bookstore,store,JKT-TSM,2,21,4,1364000
 Sinar Starbooks,online,ONLINE,2,22,8,2507907
 Wonder Bookstore,online,HUBLIFE,3,2,3,595389
 Wonder Bookstore,online,BALI-BERAWA,3,7,2,283056
 Wonder Bookstore,store,BALI-BERAWA,3,7,7,632600
-Wonder Bookstore,online,PIM,3,8,17,3462021
+Wonder Bookstore,online,PIM,3,8,18,3581360
 Wonder Bookstore,store,PAMERAN ASHTA,3,8,21,2989580
 Wonder Bookstore,store,PAMERAN ASHTA,3,9,45,5634160
 Wonder Bookstore,online,BALI-BERAWA,3,9,7,1544405
-Wonder Bookstore,store,BALI-TSM,3,9,2,699100
+Wonder Bookstore,store,BALI-TSM,3,9,4,1720700
 Wonder Bookstore,store,PAMERAN ASHTA,3,10,10,2838200
 Wonder Bookstore,store,PAMERAN ASHTA,3,11,26,5139860
 Wonder Bookstore,store,PAMERAN ASHTA,3,12,12,1439880
 Wonder Bookstore,store,PAMERAN ASHTA,3,13,4,521100
 Wonder Bookstore,store,PAMERAN ASHTA,3,14,6,1045440
-Wonder Bookstore,store,BALI-TSM,3,14,6,1440220
-Wonder Bookstore,online,BALI-BERAWA,3,14,9,1580776
+Wonder Bookstore,store,BALI-TSM,3,14,8,2853520
+Wonder Bookstore,online,BALI-BERAWA,3,14,11,1822513
 Kikkerland,online,ONLINE,3,15,1,297160
 Kikkerland,online,ONLINE,3,19,3,330030
 Kikkerland,online,ONLINE,3,20,1,160360
-Wonder Bookstore,online,BALI-BERAWA,3,21,10,1629639
+Wonder Bookstore,online,BALI-BERAWA,3,21,11,1705508
+Wonder Bookstore,online,JKT-TSM,4,0,16,3610564
+Wonder Bookstore,online,BALI-TSM,4,1,1,297160
 Sinar Starbooks,online,ONLINE,4,2,3,2276740
 Wonder Bookstore,online,HUBLIFE,4,2,1,408656
 Sinar Starbooks,online,ONLINE,4,5,2,375775
-Wonder Bookstore,online,JKT-TSM,4,5,3,526208
-Wonder Bookstore,online,BALI-TSM,4,7,1,166673
+Wonder Bookstore,online,JKT-TSM,4,5,4,701768
+Wonder Bookstore,online,BALI-BERAWA,4,7,6,1045352
+Wonder Bookstore,online,BALI-TSM,4,7,3,373867
 Wonder Bookstore,store,PAMERAN ASHTA,4,9,9,1861560
+Wonder Bookstore,online,BALI-BERAWA,4,9,9,1931937
+Wonder Bookstore,store,HUBLIFE,4,10,3,82150
+Wonder Bookstore,online,HUBLIFE,4,10,5,611442
 Wonder Bookstore,store,PAMERAN ASHTA,4,11,30,5434100
 Wonder Bookstore,store,PAMERAN ASHTA,4,12,11,3599420
 Wonder Bookstore,online,HUBLIFE,4,13,4,730416
 Wonder Bookstore,online,JKT-TSM,4,14,8,1336228
 Kikkerland,online,ONLINE,4,15,1,96710
+Wonder Bookstore,online,ONLINE,4,18,4,611342
+Wonder Bookstore,online,JKT-TSM,4,18,5,1103785
 Wonder Bookstore,online,HUBLIFE,4,18,6,1204677
 Kikkerland,online,ONLINE,4,19,1,284800
 Kikkerland,online,ONLINE,4,20,1,68210
+Wonder Bookstore,online,JKT-TSM,4,23,3,745622
 Wonder Bookstore,online,PIM,4,23,7,1022945
 Kikkerland,online,ONLINE,5,11,1,338010
 Wonder Bookstore,online,HUBLIFE,5,20,4,644281
@@ -1719,13 +1690,13 @@ Wonder Bookstore,store,BALI-BERAWA,3,5,4,0
 Wonder Bookstore,online,HUBLIFE,3,6,5,894717
 Wonder Bookstore,online,ASHTA,3,6,7,1534384
 Wonder Bookstore,online,HUBLIFE,3,7,9,1278616
-Kikkerland,online,ONLINE,3,8,1,680840
-Wonder Bookstore,store,PAMERAN JKT-TSM,3,9,13,1305000
-Wonder Bookstore,store,PAMERAN JKT-TSM,3,10,14,1422600
+Kikkerland,online,ONLINE,3,8,2,934300
+Wonder Bookstore,store,PAMERAN JKT-TSM,3,9,14,2480000
+Wonder Bookstore,store,PAMERAN JKT-TSM,3,10,15,1723200
 Sinar Starbooks,online,PAMERAN BLIBLI,3,10,2,257784
 Wonder Bookstore,online,BALI-BERAWA,3,11,7,918550
 Sinar Starbooks,online,PAMERAN BLIBLI,3,11,3,613743
-Wonder Bookstore,store,PAMERAN JKT-TSM,3,11,4,563400
+Wonder Bookstore,store,PAMERAN JKT-TSM,3,11,9,2024600
 Wonder Bookstore,store,PAMERAN JKT-TSM,3,12,10,768700
 Wonder Bookstore,store,JKT-TSM,3,12,3,699280
 Sinar Starbooks,online,PAMERAN BLIBLI,3,13,2,470346
@@ -1736,15 +1707,20 @@ Sinar Starbooks,online,PAMERAN BLIBLI,3,15,2,329184
 Kikkerland,online,ONLINE,3,22,1,132800
 Wonder Bookstore,store,PAMERAN JKT-TSM,4,7,5,832000
 Wonder Bookstore,store,JKT-TSM,4,10,3,1128940
+Wonder Bookstore,online,JKT-TSM,4,10,13,2127572
+Wonder Bookstore,store,PAMERAN JKT-TSM,4,13,9,1353700
 Wonder Bookstore,online,BALI-BERAWA,4,14,3,680468
 Wonder Bookstore,store,PAMERAN JKT-TSM,4,14,3,351800
+Wonder Bookstore,online,BALI-BERAWA,4,15,4,2092717
 Wonder Bookstore,online,JKT-TSM,4,17,6,1526018
 Sinar Starbooks,online,ONLINE,4,17,5,804875
+Wonder Bookstore,online,BALI-BERAWA,4,20,13,2218598
+Wonder Bookstore,online,JKT-TSM,4,20,6,1084378
 Wonder Bookstore,online,ONLINE,5,3,1,614178
 Wonder Bookstore,online,BALI-BERAWA,5,3,1,185800
 Kikkerland,online,ONLINE,5,14,1,82800
 Wonder Bookstore,online,BALI-BERAWA,5,20,7,1045585
-Wonder Bookstore,online,JKT-TSM,3,9,7,1141103
+Wonder Bookstore,online,JKT-TSM,3,9,8,1302302
 Wonder Bookstore,store,PAMERAN ASHTA,5,11,11,3287160
 Wonder Bookstore,online,HUBLIFE,6,1,3,418561
 Sinar Starbooks,online,ONLINE,6,3,3,1204035
@@ -1789,16 +1765,20 @@ Kikkerland,online,ONLINE,2,21,2,409510
 Wonder Bookstore,online,HUBLIFE,3,4,1,211914
 Wonder Bookstore,online,BALI-BERAWA,3,4,3,507542
 Wonder Bookstore,online,PIM,3,5,3,421854
-Wonder Bookstore,online,HUBLIFE,3,13,3,884226
+Wonder Bookstore,online,HUBLIFE,3,13,5,1337034
 Wonder Bookstore,online,BALI-TSM,3,19,2,490599
 Wonder Bookstore,online,BALI-TSM,3,21,5,694905
 Wonder Bookstore,online,BALI-BERAWA,3,22,2,366158
 Wonder Bookstore,online,HUBLIFE,4,0,2,908600
-Wonder Bookstore,online,HUBLIFE,4,1,2,255583
+Wonder Bookstore,online,HUBLIFE,4,1,3,395659
 Wonder Bookstore,online,PIM,4,3,2,460783
 Kikkerland,online,ONLINE,4,8,1,150860
+Wonder Bookstore,online,HUBLIFE,4,12,4,612297
+Wonder Bookstore,store,HUBLIFE,4,12,2,358600
 Kikkerland,online,ONLINE,4,12,3,529410
+Wonder Bookstore,online,JKT-TSM,4,15,5,682154
 Wonder Bookstore,online,HUBLIFE,4,15,3,483597
+Sinar Starbooks,online,ONLINE,4,16,4,707600
 Wonder Bookstore,online,BALI-TSM,4,18,3,481182
 Sinar Starbooks,online,ONLINE,5,6,3,1430070
 Wonder Bookstore,online,HUBLIFE,5,16,3,599421
@@ -1825,28 +1805,36 @@ Wonder Bookstore,online,HUBLIFE,2,8,5,1296949
 Wonder Bookstore,online,BALI-TSM,2,11,5,650442
 Kikkerland,online,ONLINE,2,13,1,91960
 Wonder Bookstore,online,JKT-TSM,2,15,9,2885495
-Wonder Bookstore,online,JKT-TSM,2,23,8,1162395
+Wonder Bookstore,online,JKT-TSM,2,23,7,948871
 Wonder Bookstore,online,BALI-TSM,2,23,3,331760
 Wonder Bookstore,online,JKT-TSM,3,0,4,761826
 Wonder Bookstore,online,PIM,3,0,10,1795730
 Wonder Bookstore,online,BALI-BERAWA,3,1,2,327558
 Wonder Bookstore,online,BALI-TSM,3,6,1,147544
 Sinar Starbooks,online,ONLINE,3,7,1,260375
-Wonder Bookstore,online,BALI-TSM,3,8,5,1366371
+Wonder Bookstore,online,BALI-TSM,3,8,6,1534493
 Wonder Bookstore,store,ASHTA,3,9,1,55000
-Wonder Bookstore,online,HUBLIFE,3,10,3,370588
+Wonder Bookstore,online,HUBLIFE,3,10,4,455312
 Wonder Bookstore,online,BALI-TSM,3,10,2,372693
 Wonder Bookstore,online,BALI-TSM,3,15,8,1785370
 Wonder Bookstore,store,BALI-BERAWA,3,19,4,621600
-Wonder Bookstore,online,BALI-BERAWA,3,23,3,692197
-Sinar Starbooks,online,ONLINE,3,23,6,1252420
-Wonder Bookstore,online,ASHTA,4,1,2,352466
+Wonder Bookstore,online,BALI-BERAWA,3,23,4,896061
+Sinar Starbooks,online,ONLINE,3,23,7,1419949
+Wonder Bookstore,online,PIM,4,0,18,3410217
+Wonder Bookstore,online,ONLINE,4,1,7,1262886
+Wonder Bookstore,online,ASHTA,4,1,4,830229
 Wonder Bookstore,online,BALI-BERAWA,4,2,2,431231
 Wonder Bookstore,online,HUBLIFE,4,4,1,121721
-Wonder Bookstore,online,JKT-TSM,4,6,2,322567
+Sinar Starbooks,online,ONLINE,4,6,2,762180
+Wonder Bookstore,online,JKT-TSM,4,6,4,719725
+Sinar Starbooks,online,ONLINE,4,7,2,626570
 Wonder Bookstore,store,ASHTA,4,9,1,644800
 Wonder Bookstore,online,HUBLIFE,4,17,3,319674
+Sinar Starbooks,online,ONLINE,4,20,6,2067835
 Wonder Bookstore,online,HUBLIFE,4,20,3,347469
+Sinar Starbooks,online,ONLINE,4,21,4,1051890
+Wonder Bookstore,online,JKT-TSM,4,21,7,821059
+Sinar Starbooks,online,ONLINE,4,22,5,1504719
 Sinar Starbooks,online,ONLINE,5,3,2,1305695
 Wonder Bookstore,store,PAMERAN JKT-TSM,5,10,1,55000
 Wonder Bookstore,online,BALI-TSM,5,14,4,490418
@@ -1871,10 +1859,11 @@ Kikkerland,online,ONLINE,2,19,3,365720
 Wonder Bookstore,online,BALI-BERAWA,3,2,1,510408
 Wonder Bookstore,store,PIM,3,9,1,644800
 Wonder Bookstore,store,HUBLIFE,3,11,1,65000
-Wonder Bookstore,online,BALI-TSM,3,13,3,444237
+Wonder Bookstore,online,BALI-TSM,3,13,4,562771
 Wonder Bookstore,online,ONLINE,4,3,2,512217
 Wonder Bookstore,online,ONLINE,4,4,1,142684
-Wonder Bookstore,online,PIM,4,4,1,141074
+Wonder Bookstore,online,PIM,4,4,2,263560
+Wonder Bookstore,online,ONLINE,4,5,5,647221
 Wonder Bookstore,online,BALI-TSM,4,6,3,670616
 Wonder Bookstore,store,PAMERAN ASHTA,5,18,1,4939680
 Wonder Bookstore,online,BALI-BERAWA,4,21,3,518903
@@ -1898,13 +1887,15 @@ Wonder Bookstore,store,PAMERAN JKT-TSM,3,7,5,646000
 Wonder Bookstore,store,PAMERAN JKT-TSM,3,8,2,562200
 Wonder Bookstore,store,PAMERAN JKT-TSM,5,9,2,281600
 Wonder Bookstore,store,PAMERAN JKT-TSM,3,14,3,1047000
-Wonder Bookstore,store,JKT-TSM,3,15,2,511560
+Wonder Bookstore,store,JKT-TSM,3,15,3,643360
 Wonder Bookstore,online,JKT-TSM,3,19,3,474864
-Wonder Bookstore,online,HUBLIFE,3,22,2,360287
+Wonder Bookstore,online,HUBLIFE,3,22,3,532997
 Wonder Bookstore,online,JKT-TSM,4,4,1,72778
 Wonder Bookstore,online,BALI-TSM,4,5,1,46775
-Wonder Bookstore,online,HUBLIFE,4,7,5,543388
+Wonder Bookstore,online,ASHTA,4,6,3,631296
+Wonder Bookstore,online,HUBLIFE,4,7,6,734702
 Wonder Bookstore,store,PAMERAN ASHTA,4,10,2,426780
+Wonder Bookstore,online,BALI-BERAWA,4,13,4,581921
 Wonder Bookstore,online,BALI-TSM,4,22,2,337500
 Wonder Bookstore,store,PAMERAN ASHTA,5,8,1,412560
 Wonder Bookstore,store,PAMERAN ASHTA,5,9,1,232920
@@ -1936,8 +1927,9 @@ Kikkerland,online,ONLINE,2,10,1,131800
 Wonder Bookstore,online,BALI-BERAWA,3,6,2,461340
 Wonder Bookstore,online,BALI-TSM,3,17,2,649798
 Kikkerland,online,ONLINE,3,21,1,91800
-Wonder Bookstore,online,JKT-TSM,3,23,1,76674
+Wonder Bookstore,online,JKT-TSM,3,23,2,193598
 Kikkerland,online,ONLINE,4,0,1,165800
+Wonder Bookstore,online,PIM,4,1,6,1128121
 Kikkerland,online,ONLINE,4,1,1,348800
 Wonder Bookstore,store,PAMERAN PIM,5,9,4,1696800
 Wonder Bookstore,store,PAMERAN PIM,5,10,4,1161400
@@ -1956,11 +1948,12 @@ Kikkerland,online,ONLINE,2,6,2,215600
 Wonder Bookstore,online,BALI-TSM,3,4,1,142684
 Wonder Bookstore,store,HUBLIFE,3,10,2,371800
 Wonder Bookstore,online,BALI-TSM,3,16,4,809660
-Wonder Bookstore,online,JKT-TSM,4,2,1,229624
+Wonder Bookstore,online,JKT-TSM,4,2,3,504422
 Wonder Bookstore,online,BALI-TSM,4,3,1,76674
 Wonder Bookstore,online,HUBLIFE,4,3,1,76674
 Wonder Bookstore,online,BALI-TSM,4,4,1,76674
 Wonder Bookstore,online,BALI-BERAWA,4,5,1,32399
+Wonder Bookstore,online,BALI-TSM,4,23,1,104190
 Sinar Starbooks,online,ONLINE,5,1,1,406080
 Wonder Bookstore,online,BALI-TSM,5,3,1,155371
 Wonder Bookstore,online,JKT-TSM,5,3,1,368736
@@ -1979,7 +1972,7 @@ Wonder Bookstore,store,PAMERAN BALI-BERAWA,3,11,7,644300
 Wonder Bookstore,store,PAMERAN BALI-BERAWA,3,12,13,1300000
 Wonder Bookstore,store,PAMERAN BALI-BERAWA,3,13,6,2585800
 Wonder Bookstore,store,PAMERAN BALI-BERAWA,3,14,1,60000
-Wonder Bookstore,online,BALI-BERAWA,4,3,1,181324
+Wonder Bookstore,online,BALI-BERAWA,4,3,2,360097
 Kikkerland,online,ONLINE,4,10,1,101460
 Wonder Bookstore,store,PAMERAN ASHTA,5,14,2,155000
 Wonder Bookstore,store,PAMERAN JKT-TSM,5,15,4,456600
@@ -2006,9 +1999,10 @@ Wonder Bookstore,online,BALI-TSM,2,4,1,205796
 Kikkerland,online,ONLINE,2,8,1,172810
 Wonder Bookstore,store,PAMERAN JKT-TSM,2,15,1,428800
 Wonder Bookstore,store,PAMERAN JKT-TSM,2,16,1,176800
-Kikkerland,online,ONLINE,2,16,1,499510
 Wonder Bookstore,store,PAMERAN JKT-TSM,2,17,3,331400
 Wonder Bookstore,store,PAMERAN JKT-TSM,2,18,3,635500
 Wonder Bookstore,online,PIM,3,2,1,116924
 Wonder Bookstore,online,ONLINE,3,4,1,181324
-Kikkerland,online,ONLINE,3,5,1,210710
+Wonder Bookstore,store,PAMERAN JKT-TSM,3,18,1,258800
+Sinar Starbooks,online,ONLINE,4,3,1,282035
+Sinar Starbooks,online,ONLINE,4,4,1,136580
