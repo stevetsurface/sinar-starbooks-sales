@@ -1,10 +1,4 @@
 date,brand,channel,orders,gross,discounts,marketplace_fees,shipping,net,canceled_orders,canceled_value
-2026-09-27,Sinar Starbooks,Blibli,4,756200,75620,0,0,680580,1,809800
-2026-09-27,Sinar Starbooks,Shopee,9,2075000,0,419145,0,1644605,8,2498000
-2026-09-27,Wonder Bookstore,In-store POS,169,40271103,1082063,0,0,39189040,0,0
-2026-09-27,Wonder Bookstore,Shopee,119,29598400,1334410,5517678,0,22597562,25,4926400
-2026-09-27,Wonder Bookstore,TikTok Shop,1,205800,10290,0,0,195510,1,126800
-2026-09-27,Wonder Bookstore,Tokopedia,13,2494600,116800,0,0,2377800,6,1403800
 2026-09-28,Sinar Starbooks,Shopee,17,5367000,0,1105515,0,4240235,6,1698000
 2026-09-28,Wonder Bookstore,In-store POS,81,17177302,759412,0,0,16417890,0,0
 2026-09-28,Wonder Bookstore,Shopee,102,30188200,0,5748815,0,24311885,17,3363800
@@ -496,7 +490,7 @@ date,brand,channel,orders,gross,discounts,marketplace_fees,shipping,net,canceled
 2026-12-06,Sinar Starbooks,TikTok Shop,1,363000,0,0,0,363000,0,0
 2026-12-06,Sinar Starbooks,Tokopedia,1,179000,0,0,0,179000,0,0
 2026-12-06,Wonder Bookstore,In-store POS,195,50368803,1320383,0,0,49048420,0,0
-2026-12-06,Wonder Bookstore,Shopee,92,20560400,0,4013513,0,16431887,15,3993400
+2026-12-06,Wonder Bookstore,Shopee,91,20463600,0,3994637,0,16355213,16,4090200
 2026-12-06,Wonder Bookstore,TikTok Shop,9,1637400,613810,0,0,1023590,0,0
 2026-12-06,Wonder Bookstore,Tokopedia,24,7318200,0,0,0,7318200,5,1315600
 2026-12-07,Kikkerland,Tokopedia,1,181800,0,0,0,181800,0,0
@@ -612,7 +606,7 @@ date,brand,channel,orders,gross,discounts,marketplace_fees,shipping,net,canceled
 2026-12-22,Sinar Starbooks,Shopee,19,10240000,0,2381180,0,7835070,7,3407000
 2026-12-22,Sinar Starbooks,Tokopedia,2,582000,0,0,0,582000,0,0
 2026-12-22,Wonder Bookstore,In-store POS,159,36027203,1180123,0,0,34847080,0,0
-2026-12-22,Wonder Bookstore,Shopee,97,24011400,33110,4667517,0,19190773,18,4137200
+2026-12-22,Wonder Bookstore,Shopee,97,24185200,41800,4699714,0,19322436,18,4137200
 2026-12-22,Wonder Bookstore,TikTok Shop,1,151800,7590,0,0,144210,0,0
 2026-12-22,Wonder Bookstore,Tokopedia,19,4024400,201220,0,0,3823180,1,224800
 2026-12-23,Kikkerland,Tokopedia,2,361400,15880,0,0,345520,1,525800
@@ -620,7 +614,7 @@ date,brand,channel,orders,gross,discounts,marketplace_fees,shipping,net,canceled
 2026-12-23,Sinar Starbooks,Shopee,22,8515000,0,1964900,0,6522600,4,1087000
 2026-12-23,Sinar Starbooks,Tokopedia,1,363000,0,0,0,363000,0,0
 2026-12-23,Wonder Bookstore,In-store POS,181,38433803,1100433,0,0,37333370,0,0
-2026-12-23,Wonder Bookstore,Shopee,133,26712600,9240,5209675,0,21333685,31,7031600
+2026-12-23,Wonder Bookstore,Shopee,133,27082200,27720,5278143,0,21613837,31,7031600
 2026-12-23,Wonder Bookstore,TikTok Shop,2,613600,0,0,0,613600,1,184800
 2026-12-23,Wonder Bookstore,Tokopedia,33,8343000,365950,0,0,7977050,1,234800
 2026-12-24,Kikkerland,TikTok Shop,0,0,0,0,0,0,1,221800
@@ -635,13 +629,21 @@ date,brand,channel,orders,gross,discounts,marketplace_fees,shipping,net,canceled
 2026-12-25,Kikkerland,TikTok Shop,0,0,0,0,0,0,1,241800
 2026-12-25,Sinar Starbooks,Blibli,1,186120,0,0,0,186120,0,0
 2026-12-25,Sinar Starbooks,Lazada,4,570190,12950,0,0,557240,0,0
-2026-12-25,Sinar Starbooks,Shopee,60,21577000,0,5125430,0,16376570,4,1145000
-2026-12-25,Sinar Starbooks,Tokopedia,8,3127000,0,0,0,3127000,1,349000
+2026-12-25,Sinar Starbooks,Shopee,58,20531000,0,4874050,0,15584450,6,2191000
+2026-12-25,Sinar Starbooks,Tokopedia,7,2778000,0,0,0,2778000,2,698000
 2026-12-25,Wonder Bookstore,In-store POS,261,64262103,1249353,0,0,63012750,0,0
-2026-12-25,Wonder Bookstore,Shopee,264,68168400,3352470,12607214,0,51878716,42,9352000
+2026-12-25,Wonder Bookstore,Shopee,237,61660200,3039650,11395386,0,46928914,70,16045000
 2026-12-25,Wonder Bookstore,TikTok Shop,3,566400,28070,0,0,538330,0,0
 2026-12-25,Wonder Bookstore,Tokopedia,27,7046400,327300,0,0,6719100,0,0
-2026-12-26,Sinar Starbooks,Shopee,1,726000,0,166980,0,557770,0,0
-2026-12-26,Wonder Bookstore,In-store POS,1,116000,0,0,0,116000,0,0
-2026-12-26,Wonder Bookstore,Shopee,16,2851200,142310,532314,0,2156576,0,0
-2026-12-26,Wonder Bookstore,TikTok Shop,2,303600,15180,0,0,288420,0,0
+2026-12-26,Kikkerland,Tokopedia,2,425600,21280,0,0,404320,0,0
+2026-12-26,Sinar Starbooks,Blibli,0,0,0,0,0,0,1,194220
+2026-12-26,Sinar Starbooks,Shopee,7,3529000,0,822620,0,2697630,0,0
+2026-12-26,Sinar Starbooks,Tokopedia,1,802000,0,0,0,802000,0,0
+2026-12-26,Wonder Bookstore,In-store POS,206,46559800,799560,0,0,45760240,0,0
+2026-12-26,Wonder Bookstore,Shopee,131,29903400,1452270,5481254,0,22821126,11,3247400
+2026-12-26,Wonder Bookstore,TikTok Shop,3,663400,15180,0,0,648220,0,0
+2026-12-26,Wonder Bookstore,Tokopedia,13,3879000,162830,0,0,3716170,4,1099200
+2026-12-27,Sinar Starbooks,Shopee,3,1019000,0,234370,0,780880,0,0
+2026-12-27,Wonder Bookstore,In-store POS,2,2,2,0,0,0,0,0
+2026-12-27,Wonder Bookstore,Shopee,22,5027600,230500,952338,0,3817262,2,323600
+2026-12-27,Wonder Bookstore,Tokopedia,1,179000,8950,0,0,170050,0,0
