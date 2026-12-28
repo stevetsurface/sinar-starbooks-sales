@@ -8880,28 +8880,55 @@ date,brand,channel,location,orders,revenue,canceled
 2026-12-26,Wonder Bookstore,In-store POS,PAMERAN JKT-TSM,12,2666000,0
 2026-12-26,Wonder Bookstore,In-store POS,PIM,44,9730560,0
 2026-12-26,Wonder Bookstore,Shopee,ASHTA,27,5041611,0
-2026-12-26,Wonder Bookstore,Shopee,BALI-BERAWA,11,1638981,1
-2026-12-26,Wonder Bookstore,Shopee,BALI-TSM,8,1782907,1
-2026-12-26,Wonder Bookstore,Shopee,HUBLIFE,10,1748410,0
+2026-12-26,Wonder Bookstore,Shopee,BALI-BERAWA,10,1401018,2
+2026-12-26,Wonder Bookstore,Shopee,BALI-TSM,7,1671892,2
+2026-12-26,Wonder Bookstore,Shopee,HUBLIFE,8,1536321,2
 2026-12-26,Wonder Bookstore,Shopee,JKT-TSM,12,2370507,2
-2026-12-26,Wonder Bookstore,Shopee,ONLINE,44,5152687,6
-2026-12-26,Wonder Bookstore,Shopee,PIM,19,5086023,1
+2026-12-26,Wonder Bookstore,Shopee,ONLINE,29,4613329,21
+2026-12-26,Wonder Bookstore,Shopee,PIM,18,4838270,2
 2026-12-26,Wonder Bookstore,TikTok Shop,ASHTA,1,359800,0
 2026-12-26,Wonder Bookstore,TikTok Shop,HUBLIFE,1,134710,0
 2026-12-26,Wonder Bookstore,TikTok Shop,ONLINE,1,153710,0
 2026-12-26,Wonder Bookstore,Tokopedia,ASHTA,2,379820,0
 2026-12-26,Wonder Bookstore,Tokopedia,BALI-BERAWA,1,78660,0
 2026-12-26,Wonder Bookstore,Tokopedia,HUBLIFE,0,0,1
-2026-12-26,Wonder Bookstore,Tokopedia,JKT-TSM,2,606670,0
+2026-12-26,Wonder Bookstore,Tokopedia,JKT-TSM,0,0,2
 2026-12-26,Wonder Bookstore,Tokopedia,ONLINE,3,521930,0
 2026-12-26,Wonder Bookstore,Tokopedia,PIM,5,2129090,3
-2026-12-27,Sinar Starbooks,Shopee,ONLINE,3,780880,0
-2026-12-27,Wonder Bookstore,In-store POS,BALI-BERAWA,2,0,0
-2026-12-27,Wonder Bookstore,Shopee,ASHTA,4,701096,0
-2026-12-27,Wonder Bookstore,Shopee,BALI-BERAWA,3,414020,0
-2026-12-27,Wonder Bookstore,Shopee,BALI-TSM,1,114294,0
-2026-12-27,Wonder Bookstore,Shopee,HUBLIFE,2,282445,0
-2026-12-27,Wonder Bookstore,Shopee,JKT-TSM,3,461764,0
-2026-12-27,Wonder Bookstore,Shopee,ONLINE,6,809169,2
-2026-12-27,Wonder Bookstore,Shopee,PIM,3,1034474,0
-2026-12-27,Wonder Bookstore,Tokopedia,JKT-TSM,1,170050,0
+2026-12-27,Sinar Starbooks,Blibli,ONLINE,2,266580,0
+2026-12-27,Sinar Starbooks,Lazada,ONLINE,4,572330,2
+2026-12-27,Sinar Starbooks,Shopee,ONLINE,14,3962020,1
+2026-12-27,Wonder Bookstore,In-store POS,ASHTA,81,17818780,0
+2026-12-27,Wonder Bookstore,In-store POS,BALI-BERAWA,16,2723400,0
+2026-12-27,Wonder Bookstore,In-store POS,BALI-TSM,25,5107870,0
+2026-12-27,Wonder Bookstore,In-store POS,HUBLIFE,7,713964,0
+2026-12-27,Wonder Bookstore,In-store POS,JKT-TSM,15,5444650,0
+2026-12-27,Wonder Bookstore,In-store POS,PAMERAN JKT-TSM,12,2304000,0
+2026-12-27,Wonder Bookstore,In-store POS,PIM,48,9935520,0
+2026-12-27,Wonder Bookstore,Shopee,ASHTA,16,3045547,3
+2026-12-27,Wonder Bookstore,Shopee,BALI-BERAWA,23,4419018,3
+2026-12-27,Wonder Bookstore,Shopee,BALI-TSM,7,710669,0
+2026-12-27,Wonder Bookstore,Shopee,HUBLIFE,12,1559803,1
+2026-12-27,Wonder Bookstore,Shopee,JKT-TSM,21,3705062,0
+2026-12-27,Wonder Bookstore,Shopee,ONLINE,44,4900731,6
+2026-12-27,Wonder Bookstore,Shopee,PIM,20,4632653,5
+2026-12-27,Wonder Bookstore,TikTok Shop,ASHTA,1,150860,0
+2026-12-27,Wonder Bookstore,TikTok Shop,BALI-BERAWA,3,741380,0
+2026-12-27,Wonder Bookstore,TikTok Shop,BALI-TSM,0,0,1
+2026-12-27,Wonder Bookstore,TikTok Shop,JKT-TSM,1,150860,0
+2026-12-27,Wonder Bookstore,Tokopedia,ASHTA,6,1699150,0
+2026-12-27,Wonder Bookstore,Tokopedia,BALI-BERAWA,2,1078820,0
+2026-12-27,Wonder Bookstore,Tokopedia,BALI-TSM,1,132050,0
+2026-12-27,Wonder Bookstore,Tokopedia,HUBLIFE,1,75050,0
+2026-12-27,Wonder Bookstore,Tokopedia,JKT-TSM,1,150860,1
+2026-12-27,Wonder Bookstore,Tokopedia,ONLINE,2,335370,0
+2026-12-27,Wonder Bookstore,Tokopedia,PIM,3,499420,1
+2026-12-28,Sinar Starbooks,Shopee,ONLINE,4,1621260,2
+2026-12-28,Wonder Bookstore,In-store POS,BALI-BERAWA,6,282000,0
+2026-12-28,Wonder Bookstore,Shopee,ASHTA,2,499498,0
+2026-12-28,Wonder Bookstore,Shopee,BALI-TSM,1,347637,0
+2026-12-28,Wonder Bookstore,Shopee,ONLINE,2,82508,0
+2026-12-28,Wonder Bookstore,Shopee,PIM,3,394081,0
+2026-12-28,Wonder Bookstore,TikTok Shop,JKT-TSM,1,112860,0
+2026-12-28,Wonder Bookstore,Tokopedia,ASHTA,1,376010,0
+2026-12-28,Wonder Bookstore,Tokopedia,BALI-BERAWA,1,286710,0
