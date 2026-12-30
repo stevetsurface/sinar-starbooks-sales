@@ -2,9 +2,9 @@ brand,channel,status,orders,value,reordered_orders,reordered_value
 Kikkerland,TikTok Shop,CANCELED,9,2628200,1,221800
 Kikkerland,TikTok Shop,RETURNED,4,2038200,0,0
 Kikkerland,Tokopedia,CANCELED,15,4223400,4,1546600
-Sinar Starbooks,Blibli,CANCELED,34,4953800,2,186800
-Sinar Starbooks,Lazada,CANCELED,18,3573040,5,996780
-Sinar Starbooks,Shopee,CANCELED,401,199359000,178,99885000
+Sinar Starbooks,Blibli,CANCELED,34,5139920,2,186800
+Sinar Starbooks,Lazada,CANCELED,20,3873500,5,996780
+Sinar Starbooks,Shopee,CANCELED,397,197979000,177,99551000
 Sinar Starbooks,Shopee,RETURNED,19,11425000,5,2293000
 Sinar Starbooks,TikTok Shop,CANCELED,4,809000,0,0
 Sinar Starbooks,Tokopedia,CANCELED,42,11257000,3,689000
@@ -12,10 +12,9 @@ Sinar Starbooks,Tokopedia,RETURNED,1,334000,0,0
 Wonder Bookstore,In-store POS,CANCELED,8,1164700,1,339600
 Wonder Bookstore,In-store POS,COMPLETED,2,183000,0,0
 Wonder Bookstore,Internal / B2B,CANCELED,1,6660000,0,0
-Wonder Bookstore,Shopee,CANCELED,2315,573251000,755,201022400
-Wonder Bookstore,Shopee,RETURNED,152,53268400,40,13827400
-Wonder Bookstore,TikTok Shop,CANCELED,45,10680000,13,3199200
+Wonder Bookstore,Shopee,CANCELED,2320,574234800,757,201241000
+Wonder Bookstore,Shopee,RETURNED,149,51052200,41,13923200
+Wonder Bookstore,TikTok Shop,CANCELED,43,9649400,10,2102800
 Wonder Bookstore,TikTok Shop,RETURNED,4,1411200,1,738800
-Wonder Bookstore,Tokopedia,CANCELED,226,57904394,40,12070798
-Wonder Bookstore,Tokopedia,REQUEST_CANCEL,1,242800,0,0
-Wonder Bookstore,Tokopedia,RETURNED,13,4088200,5,1565400
+Wonder Bookstore,Tokopedia,CANCELED,229,59768994,45,14651998
+Wonder Bookstore,Tokopedia,RETURNED,14,4402800,5,1565400
