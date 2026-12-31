@@ -8801,7 +8801,7 @@ date,brand,channel,location,orders,revenue,canceled
 2026-12-23,Wonder Bookstore,Shopee,BALI-TSM,6,971541,1
 2026-12-23,Wonder Bookstore,Shopee,HUBLIFE,11,1363766,1
 2026-12-23,Wonder Bookstore,Shopee,JKT-TSM,18,2804632,3
-2026-12-23,Wonder Bookstore,Shopee,ONLINE,19,2266276,11
+2026-12-23,Wonder Bookstore,Shopee,ONLINE,19,2404935,11
 2026-12-23,Wonder Bookstore,Shopee,PIM,42,7339150,4
 2026-12-23,Wonder Bookstore,TikTok Shop,HUBLIFE,1,184800,1
 2026-12-23,Wonder Bookstore,TikTok Shop,JKT-TSM,1,428800,0
@@ -8834,7 +8834,7 @@ date,brand,channel,location,orders,revenue,canceled
 2026-12-24,Wonder Bookstore,TikTok Shop,BALI-BERAWA,2,451820,0
 2026-12-24,Wonder Bookstore,TikTok Shop,ONLINE,1,126160,0
 2026-12-24,Wonder Bookstore,Tokopedia,ASHTA,1,221160,1
-2026-12-24,Wonder Bookstore,Tokopedia,BALI-BERAWA,1,272460,0
+2026-12-24,Wonder Bookstore,Tokopedia,BALI-BERAWA,0,0,1
 2026-12-24,Wonder Bookstore,Tokopedia,HUBLIFE,1,172710,0
 2026-12-24,Wonder Bookstore,Tokopedia,JKT-TSM,1,154660,2
 2026-12-24,Wonder Bookstore,Tokopedia,ONLINE,1,495800,1
@@ -8842,7 +8842,7 @@ date,brand,channel,location,orders,revenue,canceled
 2026-12-25,Kikkerland,TikTok Shop,ONLINE,0,0,1
 2026-12-25,Sinar Starbooks,Blibli,ONLINE,0,0,1
 2026-12-25,Sinar Starbooks,Lazada,ONLINE,3,407220,1
-2026-12-25,Sinar Starbooks,Shopee,ONLINE,58,15584450,6
+2026-12-25,Sinar Starbooks,Shopee,ONLINE,57,15379340,7
 2026-12-25,Sinar Starbooks,Tokopedia,ONLINE,7,2778000,2
 2026-12-25,Wonder Bookstore,In-store POS,ASHTA,118,32355010,0
 2026-12-25,Wonder Bookstore,In-store POS,BALI-BERAWA,24,3823600,0
@@ -8851,12 +8851,12 @@ date,brand,channel,location,orders,revenue,canceled
 2026-12-25,Wonder Bookstore,In-store POS,JKT-TSM,18,3943400,0
 2026-12-25,Wonder Bookstore,In-store POS,PAMERAN JKT-TSM,16,3472000,0
 2026-12-25,Wonder Bookstore,In-store POS,PIM,53,12550880,0
-2026-12-25,Wonder Bookstore,Shopee,ASHTA,47,9794981,14
+2026-12-25,Wonder Bookstore,Shopee,ASHTA,45,9582127,16
 2026-12-25,Wonder Bookstore,Shopee,BALI-BERAWA,27,4512222,12
 2026-12-25,Wonder Bookstore,Shopee,BALI-TSM,17,4118265,2
 2026-12-25,Wonder Bookstore,Shopee,HUBLIFE,17,3315349,7
 2026-12-25,Wonder Bookstore,Shopee,JKT-TSM,25,4531689,17
-2026-12-25,Wonder Bookstore,Shopee,ONLINE,34,5551010,10
+2026-12-25,Wonder Bookstore,Shopee,ONLINE,33,5335990,11
 2026-12-25,Wonder Bookstore,Shopee,PIM,64,13207509,14
 2026-12-25,Wonder Bookstore,TikTok Shop,ASHTA,1,233510,0
 2026-12-25,Wonder Bookstore,TikTok Shop,JKT-TSM,1,151110,0
@@ -8879,7 +8879,7 @@ date,brand,channel,location,orders,revenue,canceled
 2026-12-26,Wonder Bookstore,In-store POS,JKT-TSM,22,3995760,0
 2026-12-26,Wonder Bookstore,In-store POS,PAMERAN JKT-TSM,12,2666000,0
 2026-12-26,Wonder Bookstore,In-store POS,PIM,44,9730560,0
-2026-12-26,Wonder Bookstore,Shopee,ASHTA,27,5041611,0
+2026-12-26,Wonder Bookstore,Shopee,ASHTA,25,4711751,2
 2026-12-26,Wonder Bookstore,Shopee,BALI-BERAWA,10,1401018,2
 2026-12-26,Wonder Bookstore,Shopee,BALI-TSM,7,1671892,2
 2026-12-26,Wonder Bookstore,Shopee,HUBLIFE,8,1536321,2
@@ -8910,7 +8910,7 @@ date,brand,channel,location,orders,revenue,canceled
 2026-12-27,Wonder Bookstore,Shopee,BALI-TSM,7,710669,0
 2026-12-27,Wonder Bookstore,Shopee,HUBLIFE,12,1559803,1
 2026-12-27,Wonder Bookstore,Shopee,JKT-TSM,20,3581812,1
-2026-12-27,Wonder Bookstore,Shopee,ONLINE,44,5029730,6
+2026-12-27,Wonder Bookstore,Shopee,ONLINE,44,5417532,6
 2026-12-27,Wonder Bookstore,Shopee,PIM,18,3679064,7
 2026-12-27,Wonder Bookstore,TikTok Shop,ASHTA,1,150860,0
 2026-12-27,Wonder Bookstore,TikTok Shop,BALI-BERAWA,3,741380,0
@@ -8940,7 +8940,7 @@ date,brand,channel,location,orders,revenue,canceled
 2026-12-28,Wonder Bookstore,Shopee,BALI-TSM,8,1452363,1
 2026-12-28,Wonder Bookstore,Shopee,HUBLIFE,6,815854,0
 2026-12-28,Wonder Bookstore,Shopee,JKT-TSM,8,1032883,0
-2026-12-28,Wonder Bookstore,Shopee,ONLINE,39,4253654,6
+2026-12-28,Wonder Bookstore,Shopee,ONLINE,38,4461543,7
 2026-12-28,Wonder Bookstore,Shopee,PIM,15,2773275,2
 2026-12-28,Wonder Bookstore,TikTok Shop,JKT-TSM,1,112860,0
 2026-12-28,Wonder Bookstore,TikTok Shop,ONLINE,1,196460,2
@@ -8952,7 +8952,7 @@ date,brand,channel,location,orders,revenue,canceled
 2026-12-28,Wonder Bookstore,Tokopedia,ONLINE,5,1146630,1
 2026-12-28,Wonder Bookstore,Tokopedia,PIM,4,1534290,0
 2026-12-29,Kikkerland,Tokopedia,ONLINE,1,242060,1
-2026-12-29,Sinar Starbooks,Blibli,ONLINE,1,166320,1
+2026-12-29,Sinar Starbooks,Blibli,ONLINE,2,166320,1
 2026-12-29,Sinar Starbooks,Shopee,ONLINE,14,3518415,0
 2026-12-29,Sinar Starbooks,Tokopedia,ONLINE,3,717000,0
 2026-12-29,Wonder Bookstore,In-store POS,ASHTA,52,62390140,0
@@ -8962,31 +8962,51 @@ date,brand,channel,location,orders,revenue,canceled
 2026-12-29,Wonder Bookstore,In-store POS,JKT-TSM,13,2360540,0
 2026-12-29,Wonder Bookstore,In-store POS,PAMERAN JKT-TSM,9,1398920,0
 2026-12-29,Wonder Bookstore,In-store POS,PIM,28,8625880,0
-2026-12-29,Wonder Bookstore,Shopee,ASHTA,15,3515091,5
-2026-12-29,Wonder Bookstore,Shopee,BALI-BERAWA,10,2023604,0
+2026-12-29,Wonder Bookstore,Shopee,ASHTA,13,3267201,7
+2026-12-29,Wonder Bookstore,Shopee,BALI-BERAWA,8,1546646,2
 2026-12-29,Wonder Bookstore,Shopee,BALI-TSM,4,485315,0
 2026-12-29,Wonder Bookstore,Shopee,HUBLIFE,8,1135837,1
 2026-12-29,Wonder Bookstore,Shopee,JKT-TSM,11,2040123,3
-2026-12-29,Wonder Bookstore,Shopee,ONLINE,42,6697583,5
-2026-12-29,Wonder Bookstore,Shopee,PIM,15,4591541,3
+2026-12-29,Wonder Bookstore,Shopee,ONLINE,39,6095007,8
+2026-12-29,Wonder Bookstore,Shopee,PIM,14,4405387,4
 2026-12-29,Wonder Bookstore,TikTok Shop,ASHTA,1,172710,0
 2026-12-29,Wonder Bookstore,TikTok Shop,BALI-BERAWA,1,549860,0
 2026-12-29,Wonder Bookstore,TikTok Shop,BALI-TSM,1,169860,0
-2026-12-29,Wonder Bookstore,Tokopedia,ASHTA,4,1437230,2
+2026-12-29,Wonder Bookstore,Tokopedia,ASHTA,3,1191180,3
 2026-12-29,Wonder Bookstore,Tokopedia,BALI-BERAWA,2,493620,0
 2026-12-29,Wonder Bookstore,Tokopedia,JKT-TSM,1,355800,0
 2026-12-29,Wonder Bookstore,Tokopedia,ONLINE,5,1583990,2
-2026-12-29,Wonder Bookstore,Tokopedia,PIM,4,853100,4
-2026-12-30,Sinar Starbooks,Lazada,ONLINE,1,145800,0
-2026-12-30,Sinar Starbooks,Shopee,ONLINE,2,610555,0
-2026-12-30,Wonder Bookstore,In-store POS,BALI-BERAWA,2,0,0
-2026-12-30,Wonder Bookstore,Shopee,ASHTA,4,923745,1
-2026-12-30,Wonder Bookstore,Shopee,BALI-BERAWA,5,670612,0
-2026-12-30,Wonder Bookstore,Shopee,BALI-TSM,1,50109,0
-2026-12-30,Wonder Bookstore,Shopee,HUBLIFE,2,215333,1
-2026-12-30,Wonder Bookstore,Shopee,JKT-TSM,2,637797,1
-2026-12-30,Wonder Bookstore,Shopee,ONLINE,14,755796,2
-2026-12-30,Wonder Bookstore,Shopee,PIM,2,298248,0
-2026-12-30,Wonder Bookstore,TikTok Shop,ONLINE,1,165110,1
-2026-12-30,Wonder Bookstore,Tokopedia,BALI-BERAWA,1,125210,0
-2026-12-30,Wonder Bookstore,Tokopedia,PIM,2,403370,0
+2026-12-29,Wonder Bookstore,Tokopedia,PIM,3,651890,5
+2026-12-30,Sinar Starbooks,Blibli,ONLINE,2,858780,0
+2026-12-30,Sinar Starbooks,Lazada,ONLINE,0,0,1
+2026-12-30,Sinar Starbooks,Shopee,ONLINE,13,5530630,2
+2026-12-30,Sinar Starbooks,Tokopedia,ONLINE,1,224000,0
+2026-12-30,Wonder Bookstore,In-store POS,ASHTA,56,11060080,0
+2026-12-30,Wonder Bookstore,In-store POS,BALI-BERAWA,25,4967700,0
+2026-12-30,Wonder Bookstore,In-store POS,BALI-TSM,12,3400620,0
+2026-12-30,Wonder Bookstore,In-store POS,HUBLIFE,4,599000,0
+2026-12-30,Wonder Bookstore,In-store POS,JKT-TSM,19,3783080,0
+2026-12-30,Wonder Bookstore,In-store POS,PAMERAN JKT-TSM,3,331800,0
+2026-12-30,Wonder Bookstore,In-store POS,PIM,45,11385120,0
+2026-12-30,Wonder Bookstore,Shopee,ASHTA,19,3463161,3
+2026-12-30,Wonder Bookstore,Shopee,BALI-BERAWA,10,1574017,3
+2026-12-30,Wonder Bookstore,Shopee,BALI-TSM,5,863344,0
+2026-12-30,Wonder Bookstore,Shopee,HUBLIFE,5,605550,2
+2026-12-30,Wonder Bookstore,Shopee,JKT-TSM,15,2829429,2
+2026-12-30,Wonder Bookstore,Shopee,ONLINE,64,3652634,6
+2026-12-30,Wonder Bookstore,Shopee,PIM,33,6319222,2
+2026-12-30,Wonder Bookstore,TikTok Shop,ONLINE,2,257070,1
+2026-12-30,Wonder Bookstore,TikTok Shop,PIM,1,327560,0
+2026-12-30,Wonder Bookstore,Tokopedia,ASHTA,4,863740,0
+2026-12-30,Wonder Bookstore,Tokopedia,BALI-BERAWA,3,458280,1
+2026-12-30,Wonder Bookstore,Tokopedia,ONLINE,3,959370,0
+2026-12-30,Wonder Bookstore,Tokopedia,PIM,5,852150,0
+2026-12-31,Wonder Bookstore,In-store POS,BALI-BERAWA,6,463800,0
+2026-12-31,Wonder Bookstore,Shopee,ASHTA,4,859731,1
+2026-12-31,Wonder Bookstore,Shopee,BALI-BERAWA,2,407054,0
+2026-12-31,Wonder Bookstore,Shopee,HUBLIFE,2,150933,0
+2026-12-31,Wonder Bookstore,Shopee,PIM,4,938687,1
+2026-12-31,Wonder Bookstore,TikTok Shop,JKT-TSM,1,154660,0
+2026-12-31,Wonder Bookstore,Tokopedia,ASHTA,1,167010,0
+2026-12-31,Wonder Bookstore,Tokopedia,BALI-BERAWA,1,639920,0
+2026-12-31,Wonder Bookstore,Tokopedia,PIM,2,337820,0
